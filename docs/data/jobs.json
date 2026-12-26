@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T17:19:05.475722+00:00",
+ "generated_at": "2026-12-26T16:33:55.662468+00:00",
  "candidate": {
   "name": "Hassan Afzaal, PhD",
   "headline": "Agricultural Engineer | AI, Computer Vision & Precision Agriculture",
@@ -23,41 +23,41 @@
   "floor": 22
  },
  "stats": {
-  "total": 444,
+  "total": 438,
   "new": 0,
-  "raw_fetched": 3466,
-  "rejected_non_ag": 2559,
+  "raw_fetched": 3440,
+  "rejected_non_ag": 2549,
   "queries_run": 341,
   "queries_failed": 0,
   "strong": 16,
-  "good": 198,
+  "good": 194,
   "countries": 14,
-  "carried_over": 99,
+  "carried_over": 101,
   "learning": {
    "ready": false,
    "ratings": 0,
    "likes": [],
    "dislikes": []
   },
-  "canada": 26,
-  "canada_faculty": 12,
-  "tenure_track": 56,
-  "faculty": 132,
+  "canada": 25,
+  "canada_faculty": 11,
+  "tenure_track": 54,
+  "faculty": 129,
   "per_source": {
-   "Nature Careers": 395,
+   "Nature Careers": 389,
    "Chronicle of Higher Ed": 904,
    "Inside Higher Ed": 920,
-   "HigherEdJobs": 223,
+   "HigherEdJobs": 213,
    "jobs.ac.uk": 337,
-   "EURAXESS": 100,
+   "EURAXESS": 120,
    "jobRxiv": 80,
    "CAUT (Canada)": 132,
-   "University portal (Canada)": 153,
-   "NRC (federal)": 37,
-   "University of Toronto": 49,
-   "Nova Scotia (provincial)": 55,
+   "University portal (Canada)": 131,
    "Dalhousie University": 46,
-   "University of Guelph": 35
+   "University of Guelph": 35,
+   "Nova Scotia (provincial)": 55,
+   "NRC (federal)": 36,
+   "University of Toronto": 42
   }
  },
  "jobs": [
@@ -106,7 +106,7 @@
    "is_government": false,
    "priority": 0,
    "id": "dedc384e1434ff96",
-   "age_days": 35,
+   "age_days": 36,
    "carried_over": true,
    "is_new": false,
    "first_seen": "2026-11-21T17:43:07.711014+00:00",
@@ -152,11 +152,11 @@
    "is_government": false,
    "priority": 0,
    "id": "7fdf74a4d356a4cd",
-   "age_days": 1,
+   "age_days": 2,
    "also_on": [],
    "first_seen": "2026-12-24T17:24:41.776790+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Assistant Professor of Soil Science within the Earth System",
@@ -197,57 +197,11 @@
    "is_government": false,
    "priority": 0,
    "id": "960af0ae93f73b04",
-   "age_days": 14,
+   "age_days": 15,
    "also_on": [],
    "first_seen": "2026-12-12T03:33:18.531328+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
-  },
-  {
-   "title": "Tenure-Track Assistant Professor in Animal Physiology",
-   "org": "University of Alberta",
-   "location": "Canada",
-   "url": "https://www.academicwork.ca/jobs/tenure-track-assistant-professor-in-animal-physiology-university-of-alberta",
-   "posted": "2026-11-24T00:00:00+00:00",
-   "summary": "The Department of Biological Sciences at the University of Alberta invites applications for a tenure-track position in the area of Animal Physiology. We are primarily seeking an emerging scholar to hire at the Assistant Professor level, with strong potential to develop a productive research program.",
-   "salary": "",
-   "source": "CAUT (Canada)",
-   "score": 65.0,
-   "role": "Tenure-Track Faculty",
-   "synergy": false,
-   "is_agricultural": true,
-   "via_discipline": false,
-   "ag_strength": 0.727,
-   "tech_strength": 0.0,
-   "ag_areas": [
-    "Agriculture, Crop & Soil Science"
-   ],
-   "tech_areas": [],
-   "matched": {
-    "Agriculture, Crop & Soil Science": [
-     "Animal physiology"
-    ]
-   },
-   "match_terms": [
-    "Animal physiology"
-   ],
-   "areas": [
-    "Agriculture, Crop & Soil Science"
-   ],
-   "country": "Canada",
-   "region": "North America",
-   "is_faculty": true,
-   "is_tenure_track": true,
-   "is_priority_country": true,
-   "is_government": false,
-   "priority": 0,
-   "id": "2efe97be8ddba454",
-   "age_days": 31,
-   "carried_over": true,
-   "is_new": false,
-   "first_seen": "2026-11-24T20:46:14.490643+00:00",
-   "last_seen": "2026-12-15T07:51:39.266695+00:00",
-   "also_on": []
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Assistant/Associate Professor and Canada Research Chair Tier 2 in Integrated Animal Physiology",
@@ -290,11 +244,11 @@
    "is_government": false,
    "priority": 0,
    "id": "a457db71313ae5e8",
-   "age_days": 18,
+   "age_days": 19,
    "also_on": [],
    "first_seen": "2026-08-13T09:42:05.317074+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Assistant Professor - Urban Environmental Remote Sensing",
@@ -337,13 +291,13 @@
    "is_government": false,
    "priority": 0,
    "id": "3fc2b2fb0c08e4d7",
-   "age_days": 1,
+   "age_days": 2,
    "also_on": [
     "Inside Higher Ed"
    ],
    "first_seen": "2026-10-28T16:46:31.721258+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "College Professor - Agriculture Business",
@@ -384,7 +338,7 @@
    "is_government": false,
    "priority": 0,
    "id": "382b26b899d216f4",
-   "age_days": 30,
+   "age_days": 31,
    "carried_over": true,
    "is_new": false,
    "first_seen": "2026-11-26T19:45:25.183214+00:00",
@@ -434,7 +388,7 @@
    "is_government": false,
    "priority": 0,
    "id": "1409d6a047268ec8",
-   "age_days": 21,
+   "age_days": 22,
    "carried_over": true,
    "is_new": false,
    "first_seen": "2026-12-04T19:19:16.170338+00:00",
@@ -490,11 +444,11 @@
    "is_government": false,
    "priority": 0,
    "id": "18fe9a3cd35d4cf0",
-   "age_days": 2,
+   "age_days": 3,
    "also_on": [],
    "first_seen": "2026-12-24T17:24:41.776790+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Assistant or Associate Professor - CRC Tier 2 – Indigenous Health, Food Security and Environmental Change in Northern Canada",
@@ -535,7 +489,7 @@
    "is_government": false,
    "priority": 0,
    "id": "b35db5ffff639d15",
-   "age_days": 29,
+   "age_days": 30,
    "carried_over": true,
    "is_new": false,
    "first_seen": "2026-11-26T19:45:25.183214+00:00",
@@ -581,11 +535,11 @@
    "is_government": false,
    "priority": 0,
    "id": "47385394ee3c1420",
-   "age_days": 14,
+   "age_days": 15,
    "also_on": [],
    "first_seen": "2026-12-11T03:42:10.648758+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Assistant Professor in Equine Biosciences",
@@ -628,11 +582,11 @@
    "is_government": false,
    "priority": 0,
    "id": "06f4c7b93d94485b",
-   "age_days": 21,
+   "age_days": 22,
    "also_on": [],
    "first_seen": "2026-08-13T09:42:05.317074+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Agricultural Data Solutions Internship",
@@ -699,11 +653,11 @@
    "is_government": true,
    "priority": 1,
    "id": "fc64c3e89d2c0d0c",
-   "age_days": 10,
+   "age_days": 11,
    "also_on": [],
    "first_seen": "2026-12-16T04:50:10.209177+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Summer Students, Forestry",
@@ -751,11 +705,11 @@
    "is_government": true,
    "priority": 1,
    "id": "6a4a775f7f396d69",
-   "age_days": 7,
+   "age_days": 8,
    "also_on": [],
    "first_seen": "2026-12-19T15:33:15.252036+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Agricultural Career Promotion Coordinator - Program Admin Officer 1-2",
@@ -805,7 +759,7 @@
    "is_government": true,
    "priority": 1,
    "id": "9a8da34444d58a1e",
-   "age_days": 17,
+   "age_days": 18,
    "carried_over": true,
    "is_new": false,
    "first_seen": "2026-12-08T22:01:17.350260+00:00",
@@ -853,11 +807,11 @@
    "is_government": true,
    "priority": 1,
    "id": "868e0d79d27334cd",
-   "age_days": 3,
+   "age_days": 4,
    "also_on": [],
    "first_seen": "2026-12-23T17:30:28.373331+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Clerk 3 (Administrative and Program Support) (Food Safety and Crown Lending Agencies)",
@@ -911,11 +865,11 @@
    "is_government": true,
    "priority": 1,
    "id": "0814c23259d357a6",
-   "age_days": 10,
+   "age_days": 11,
    "also_on": [],
    "first_seen": "2026-12-16T04:50:10.209177+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Agronomy Technician",
@@ -958,7 +912,7 @@
    "is_government": false,
    "priority": 1,
    "id": "7b669f953a7d1794",
-   "age_days": 21,
+   "age_days": 22,
    "carried_over": true,
    "is_new": false,
    "first_seen": "2026-12-20T15:46:17.662398+00:00",
@@ -1004,11 +958,11 @@
    "is_government": false,
    "priority": 1,
    "id": "9ec87733bdbb07ec",
-   "age_days": 7,
+   "age_days": 8,
    "also_on": [],
    "first_seen": "2026-12-18T16:26:30.386469+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Animal Science Technician",
@@ -1049,7 +1003,7 @@
    "is_government": false,
    "priority": 1,
    "id": "b135bae5e5b3eeda",
-   "age_days": 9,
+   "age_days": 10,
    "carried_over": true,
    "is_new": false,
    "first_seen": "2026-12-05T18:52:45.782015+00:00",
@@ -1097,7 +1051,7 @@
    "is_government": false,
    "priority": 1,
    "id": "c82a7b7c6d94ab2e",
-   "age_days": 16,
+   "age_days": 17,
    "carried_over": true,
    "is_new": false,
    "first_seen": "2026-12-08T22:01:17.350260+00:00",
@@ -1143,7 +1097,7 @@
    "is_government": false,
    "priority": 1,
    "id": "9268a0f7feb8dbec",
-   "age_days": 6,
+   "age_days": 7,
    "carried_over": true,
    "is_new": false,
    "first_seen": "2026-12-24T17:24:41.776790+00:00",
@@ -1191,7 +1145,7 @@
    "is_government": false,
    "priority": 1,
    "id": "08e0c0257b2e91ad",
-   "age_days": 14,
+   "age_days": 15,
    "carried_over": true,
    "is_new": false,
    "first_seen": "2026-12-12T03:33:18.531328+00:00",
@@ -1241,7 +1195,7 @@
    "is_government": false,
    "priority": 1,
    "id": "0bfdacc050d641e7",
-   "age_days": 18,
+   "age_days": 19,
    "carried_over": true,
    "is_new": false,
    "first_seen": "2026-12-07T23:56:58.796348+00:00",
@@ -1289,7 +1243,7 @@
    "is_government": false,
    "priority": 1,
    "id": "2101827d05c26d29",
-   "age_days": 21,
+   "age_days": 22,
    "carried_over": true,
    "is_new": false,
    "first_seen": "2026-12-05T18:52:45.782015+00:00",
@@ -1337,11 +1291,11 @@
    "is_government": true,
    "priority": 1,
    "id": "cbc3717d6a566f39",
-   "age_days": 22,
+   "age_days": 23,
    "also_on": [],
    "first_seen": "2026-12-04T19:19:16.170338+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "AAF Assistant Professor of Agri-food Systems Data Science",
@@ -1397,11 +1351,11 @@
    "is_government": false,
    "priority": 2,
    "id": "94b37d1089f08a03",
-   "age_days": 8,
+   "age_days": 9,
    "also_on": [],
    "first_seen": "2026-12-17T16:54:30.453145+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Assistant Professor - Pedology & Soil-Ecoinformatics",
@@ -1455,13 +1409,13 @@
    "is_government": false,
    "priority": 2,
    "id": "7bcc42b12fe1de3e",
-   "age_days": 23,
+   "age_days": 24,
    "also_on": [
     "Inside Higher Ed"
    ],
    "first_seen": "2026-12-02T08:09:21.592315+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Assistant Professor - AI-Enabled Precision and Automated Agricultural Systems",
@@ -1511,13 +1465,13 @@
    "is_government": false,
    "priority": 2,
    "id": "350debf9f1e38d3b",
-   "age_days": 45,
+   "age_days": 46,
    "also_on": [
     "Chronicle of Higher Ed"
    ],
    "first_seen": "2026-12-16T20:01:19.007911+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Assistant Professor (AI in Agriculture)",
@@ -1565,11 +1519,11 @@
    "is_government": false,
    "priority": 2,
    "id": "db119d5de9b8ec8a",
-   "age_days": 55,
+   "age_days": 56,
    "also_on": [],
    "first_seen": "2026-10-31T15:50:31.974430+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Lecturer in Agricultural Science and Data Analytics",
@@ -1617,11 +1571,11 @@
    "is_government": false,
    "priority": 2,
    "id": "2658e3a5239fd82c",
-   "age_days": 4,
+   "age_days": 5,
    "also_on": [],
    "first_seen": "2026-12-21T19:54:42.463805+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Assistant/Associate Professor - Soil Fertility/Digital Agriculture Scientist",
@@ -1670,7 +1624,7 @@
    "is_government": false,
    "priority": 2,
    "id": "6cba8f442b1f701f",
-   "age_days": 31,
+   "age_days": 32,
    "carried_over": true,
    "is_new": false,
    "first_seen": "2026-11-25T20:04:15.453583+00:00",
@@ -1724,11 +1678,11 @@
    "is_government": false,
    "priority": 2,
    "id": "b45dd5b445902d1a",
-   "age_days": 33,
+   "age_days": 34,
    "also_on": [],
    "first_seen": "2026-11-22T17:58:28.824829+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Assistant/Associate/Full Professor (Tenure-Track Faculty Positions in Food Science & Human Nutrition)",
@@ -1775,11 +1729,11 @@
    "is_government": false,
    "priority": 2,
    "id": "fbc6b5847d760a9b",
-   "age_days": 7,
+   "age_days": 8,
    "also_on": [],
    "first_seen": "2026-12-19T15:33:15.252036+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Senior lecturer/Associate Professor* in food science and food technology",
@@ -1826,7 +1780,7 @@
    "is_government": false,
    "priority": 2,
    "id": "ca7323bbf70135ab",
-   "age_days": 7,
+   "age_days": 8,
    "carried_over": true,
    "is_new": false,
    "first_seen": "2026-12-18T16:26:30.386469+00:00",
@@ -1872,11 +1826,11 @@
    "is_government": false,
    "priority": 2,
    "id": "e984ee26ad2e4456",
-   "age_days": 6,
+   "age_days": 7,
    "also_on": [],
    "first_seen": "2026-12-19T15:33:15.252036+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Lecturer I, II, or III - Agricultural Communication",
@@ -1923,13 +1877,13 @@
    "is_government": false,
    "priority": 2,
    "id": "79a4081f90dbcb51",
-   "age_days": 9,
+   "age_days": 10,
    "also_on": [
     "HigherEdJobs"
    ],
    "first_seen": "2026-12-21T19:54:42.463805+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Assistant or Associate Professorial Research Fellow in Urban Data Science and Geospatial Analytics",
@@ -1976,11 +1930,11 @@
    "is_government": false,
    "priority": 2,
    "id": "e3d3d0e6811231f4",
-   "age_days": 21,
+   "age_days": 22,
    "also_on": [],
    "first_seen": "2026-12-04T19:19:16.170338+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Professor of Agri-Food and Bioeconomy Systems",
@@ -2026,11 +1980,11 @@
    "is_government": false,
    "priority": 2,
    "id": "3ebcade9f00967a7",
-   "age_days": 43,
+   "age_days": 44,
    "also_on": [],
    "first_seen": "2026-12-13T02:09:04.933982+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Associate Professor or Professor in Genetics, Synthetic Biology, and Biological Engineering",
@@ -2071,11 +2025,11 @@
    "is_government": false,
    "priority": 2,
    "id": "2c4ab8aa839870e1",
-   "age_days": 20,
+   "age_days": 21,
    "also_on": [],
    "first_seen": "2026-12-05T18:52:45.782015+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Associate Professor or Professor in Genetics, Synthetic Biology, and Biological Engineering",
@@ -2116,11 +2070,11 @@
    "is_government": false,
    "priority": 2,
    "id": "43dab6196fc1d4ac",
-   "age_days": 91,
+   "age_days": 92,
    "also_on": [],
    "first_seen": "2026-09-28T18:14:31.893606+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Assistant Professor Of Vegetable Crop Production",
@@ -2165,11 +2119,11 @@
    "is_government": false,
    "priority": 2,
    "id": "64696661394e73f1",
-   "age_days": 14,
+   "age_days": 15,
    "also_on": [],
    "first_seen": "2026-12-13T02:09:04.933982+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Assistant Professor - Turfgrass Management",
@@ -2214,11 +2168,11 @@
    "is_government": false,
    "priority": 2,
    "id": "4d3bc7bf78cc95f8",
-   "age_days": 50,
+   "age_days": 51,
    "also_on": [],
    "first_seen": "2026-11-06T17:37:51.474524+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Assistant Professor of Dairy Business and Economic Development",
@@ -2261,11 +2215,11 @@
    "is_government": false,
    "priority": 2,
    "id": "3b3fb81daab8eda2",
-   "age_days": 3,
+   "age_days": 4,
    "also_on": [],
    "first_seen": "2026-12-21T19:54:42.463805+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Assistant Professor/Extension Agronomist",
@@ -2312,7 +2266,7 @@
    "also_on": [],
    "first_seen": "2026-12-16T20:01:19.007911+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Open Rank Tenure Track Faculty Position in Poultry Nutrition and Management - Animal Sciences",
@@ -2355,11 +2309,11 @@
    "is_government": false,
    "priority": 2,
    "id": "4c1f282add74dfef",
-   "age_days": 13,
+   "age_days": 14,
    "also_on": [],
    "first_seen": "2026-12-12T03:33:18.531328+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Assistant Professor - Row Crop Entomologist",
@@ -2402,11 +2356,11 @@
    "is_government": false,
    "priority": 2,
    "id": "4fcd0317b967a1a1",
-   "age_days": 20,
+   "age_days": 21,
    "also_on": [],
    "first_seen": "2026-12-05T18:52:45.782015+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Assistant Professor of Weed Science",
@@ -2449,7 +2403,7 @@
    "is_government": false,
    "priority": 2,
    "id": "eeed2bd54642a315",
-   "age_days": 34,
+   "age_days": 35,
    "carried_over": true,
    "is_new": false,
    "first_seen": "2026-11-24T20:46:14.490643+00:00",
@@ -2497,11 +2451,11 @@
    "is_government": false,
    "priority": 2,
    "id": "94065f104bfe55c0",
-   "age_days": 42,
+   "age_days": 43,
    "also_on": [],
    "first_seen": "2026-11-16T20:37:36.967141+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Extension Instructor or Open Rank Extension Educator - Water & Cropping Systems (York County)",
@@ -2544,11 +2498,11 @@
    "is_government": false,
    "priority": 2,
    "id": "d460f0f01934a96b",
-   "age_days": 44,
+   "age_days": 45,
    "also_on": [],
    "first_seen": "2026-11-12T18:30:15.091134+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Assistant Professor and Extension Specialist - Livestock Economics",
@@ -2591,7 +2545,7 @@
    "is_government": false,
    "priority": 2,
    "id": "90c948e6e591def9",
-   "age_days": 70,
+   "age_days": 71,
    "carried_over": true,
    "is_new": false,
    "first_seen": "2026-11-02T20:28:04.467956+00:00",
@@ -2639,7 +2593,7 @@
    "is_government": false,
    "priority": 2,
    "id": "44e1e2a680c03ccb",
-   "age_days": 71,
+   "age_days": 72,
    "carried_over": true,
    "is_new": false,
    "first_seen": "2026-10-17T13:51:06.625452+00:00",
@@ -2687,11 +2641,11 @@
    "is_government": false,
    "priority": 2,
    "id": "3f404bb83e589e49",
-   "age_days": 92,
+   "age_days": 93,
    "also_on": [],
    "first_seen": "2026-09-25T15:24:45.828812+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Instructor, Geospatial Data Science",
@@ -2738,11 +2692,11 @@
    "is_government": false,
    "priority": 2,
    "id": "372b1ba1c35aa27c",
-   "age_days": 3,
+   "age_days": 4,
    "also_on": [],
    "first_seen": "2026-12-21T19:54:42.463805+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Faculty Position (Assistant Professor) in Dairy Production Medicine, Academic Clinician Track",
@@ -2783,11 +2737,11 @@
    "is_government": false,
    "priority": 2,
    "id": "7e92a4ef282103ba",
-   "age_days": 9,
+   "age_days": 10,
    "also_on": [],
    "first_seen": "2026-12-17T16:54:30.453145+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Assistant Professor - Environmental Soil Chemistry",
@@ -2828,11 +2782,11 @@
    "is_government": false,
    "priority": 2,
    "id": "8ef169a3c3fe460d",
-   "age_days": 10,
+   "age_days": 11,
    "also_on": [],
    "first_seen": "2026-12-16T04:50:10.209177+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Assistant Professor, Soil Science",
@@ -2873,11 +2827,11 @@
    "is_government": false,
    "priority": 2,
    "id": "ff86f861da5feb50",
-   "age_days": 15,
+   "age_days": 16,
    "also_on": [],
    "first_seen": "2026-12-11T03:42:10.648758+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Assistant Professor of Agricultural Production Economics - Agricultural",
@@ -2918,11 +2872,11 @@
    "is_government": false,
    "priority": 2,
    "id": "9ff60ef952be87b0",
-   "age_days": 17,
+   "age_days": 18,
    "also_on": [],
    "first_seen": "2026-12-10T01:01:57.426514+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Assistant Professor, Horticulture",
@@ -2963,11 +2917,11 @@
    "is_government": false,
    "priority": 2,
    "id": "b152fe98fb3290ba",
-   "age_days": 18,
+   "age_days": 19,
    "also_on": [],
    "first_seen": "2026-12-07T23:56:58.796348+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Assistant Professor in Soil Science",
@@ -3008,11 +2962,11 @@
    "is_government": false,
    "priority": 2,
    "id": "55861836118506bf",
-   "age_days": 24,
+   "age_days": 25,
    "also_on": [],
    "first_seen": "2026-11-30T23:31:36.201218+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Open Rank Tenure Track Faculty Position in Agricultural Economics - ACE",
@@ -3053,21 +3007,21 @@
    "is_government": false,
    "priority": 2,
    "id": "3e2eb19966865b81",
-   "age_days": 29,
+   "age_days": 30,
    "also_on": [],
    "first_seen": "2026-11-25T20:04:15.453583+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Assistant Professor of Soil-Plant-Water Interactions",
    "org": "University of California Davis",
    "location": "",
-   "url": "https://www.nature.com/naturecareers/job/12867140/assistant-professor-of-soil-plant-water-interactions/",
-   "posted": "2026-11-25T00:07:00+00:00",
-   "summary": "$106,800 - $130,700 (annual): University of California Davis: University of California, Davis is recruiting an Assistant Professor of Soil-Plant-Water Interactions Davis, California",
-   "salary": "$106,800 - $130,700 (annual)",
-   "source": "Nature Careers",
+   "url": "https://jobs.chronicle.com/job/38071162/assistant-professor-of-soil-plant-water-interactions/",
+   "posted": "2026-11-26T00:47:06+00:00",
+   "summary": "$106,800 - $130,700: University of California Davis: Assistant Professor of Soil-Plant-Water InteractionsAssistant Professor of Soil-Plant-Water Interactions Davis, CA",
+   "salary": "$106,800 - $130,700",
+   "source": "Chronicle of Higher Ed",
    "score": 65.0,
    "role": "Tenure-Track Faculty",
    "synergy": false,
@@ -3097,14 +3051,14 @@
    "is_priority_country": false,
    "is_government": false,
    "priority": 2,
-   "id": "5ad29d9c3d79b178",
+   "id": "cde9e3218557decf",
    "age_days": 30,
    "also_on": [
-    "Chronicle of Higher Ed"
+    "Nature Careers"
    ],
-   "first_seen": "2026-11-25T20:04:15.453583+00:00",
+   "first_seen": "2026-12-17T16:54:30.453145+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Assistant Professor - Postharvest Physiology and Technology of Fruit, Tenure-Track",
@@ -3145,11 +3099,11 @@
    "is_government": false,
    "priority": 2,
    "id": "e07693b75e9c5dfc",
-   "age_days": 31,
+   "age_days": 32,
    "also_on": [],
    "first_seen": "2026-11-23T22:09:43.214738+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Assistant Professor & Extension Specialist - Poultry Hatchery",
@@ -3190,11 +3144,11 @@
    "is_government": false,
    "priority": 2,
    "id": "cef1805d3599dfa3",
-   "age_days": 36,
+   "age_days": 37,
    "also_on": [],
    "first_seen": "2026-11-20T18:42:53.538860+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Assistant Professor in Agricultural Economics - Research & Teaching",
@@ -3235,11 +3189,11 @@
    "is_government": false,
    "priority": 2,
    "id": "41ba526a5524784b",
-   "age_days": 41,
+   "age_days": 42,
    "also_on": [],
    "first_seen": "2026-11-15T17:19:59.064548+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Animal Sciences (Pathophysiology/Epidemiology), Assistant Professor **DEADLINE EXTENDED**",
@@ -3280,11 +3234,11 @@
    "is_government": false,
    "priority": 2,
    "id": "818d11cf4a64a846",
-   "age_days": 44,
+   "age_days": 45,
    "also_on": [],
    "first_seen": "2026-12-04T19:19:16.170338+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Assistant Professor - Soil Microbial Ecology",
@@ -3325,11 +3279,11 @@
    "is_government": false,
    "priority": 2,
    "id": "91786600e031a102",
-   "age_days": 44,
+   "age_days": 45,
    "also_on": [],
    "first_seen": "2026-12-18T16:26:30.386469+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Full Time Faculty - Urban Agriculture",
@@ -3370,11 +3324,11 @@
    "is_government": false,
    "priority": 2,
    "id": "bd383fc458d4d863",
-   "age_days": 57,
+   "age_days": 58,
    "also_on": [],
    "first_seen": "2026-10-31T15:50:31.974430+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Extension Instructor or Open Rank Extension Educator - HLES Urban Entomology (Lancaster County)",
@@ -3415,11 +3369,11 @@
    "is_government": false,
    "priority": 2,
    "id": "80ac5a326ba6a562",
-   "age_days": 75,
+   "age_days": 76,
    "also_on": [],
    "first_seen": "2026-10-12T19:56:13.334815+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Assistant Professor in Agricultural and Applied Economics",
@@ -3460,12 +3414,57 @@
    "is_government": false,
    "priority": 2,
    "id": "ba0207d3bdd5a1dd",
-   "age_days": 78,
+   "age_days": 79,
    "carried_over": true,
    "is_new": false,
    "first_seen": "2026-10-14T15:19:26.289336+00:00",
    "last_seen": "2026-12-20T15:46:17.662398+00:00",
    "also_on": []
+  },
+  {
+   "title": "Assistant Professor, Agricultural Economics and Agribusiness",
+   "org": "Alcorn State University",
+   "location": "",
+   "url": "https://careers.insidehighered.com/job/3554384/assistant-professor-agricultural-economics-and-agribusiness/",
+   "posted": "2026-09-23T09:00:00+00:00",
+   "summary": "Alcorn State University: Job TitleAssistant Professor, Agricultural Economics and AgribusinessEssential Job FunctionsConducts a requisite number of classes; Teaches assigned s Lorman, MS, MS",
+   "salary": "",
+   "source": "Inside Higher Ed",
+   "score": 65.0,
+   "role": "Tenure-Track Faculty",
+   "synergy": false,
+   "is_agricultural": true,
+   "via_discipline": false,
+   "ag_strength": 0.727,
+   "tech_strength": 0.0,
+   "ag_areas": [
+    "Agriculture, Crop & Soil Science"
+   ],
+   "tech_areas": [],
+   "matched": {
+    "Agriculture, Crop & Soil Science": [
+     "Agriculture"
+    ]
+   },
+   "match_terms": [
+    "Agriculture"
+   ],
+   "areas": [
+    "Agriculture, Crop & Soil Science"
+   ],
+   "country": "United States",
+   "region": "North America",
+   "is_faculty": true,
+   "is_tenure_track": true,
+   "is_priority_country": false,
+   "is_government": false,
+   "priority": 2,
+   "id": "63c7c17e8575cf8d",
+   "age_days": 94,
+   "also_on": [],
+   "first_seen": "2026-10-14T15:19:26.289336+00:00",
+   "is_new": false,
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Assistant Professor of Poultry Science",
@@ -3506,59 +3505,12 @@
    "is_government": false,
    "priority": 2,
    "id": "c9cae06e381c897a",
-   "age_days": 117,
+   "age_days": 118,
    "carried_over": true,
    "is_new": false,
    "first_seen": "2026-08-30T14:56:23.715441+00:00",
    "last_seen": "2026-12-22T17:39:35.214208+00:00",
    "also_on": []
-  },
-  {
-   "title": "Assistant Professor, Agricultural Economics and Agribusiness",
-   "org": "Alcorn State University",
-   "location": "",
-   "url": "https://jobs.chronicle.com/job/38031073/assistant-professor-agricultural-economics-and-agribusiness/",
-   "posted": "2026-08-27T09:00:00+00:00",
-   "summary": "Competitive Salary: Alcorn State University: Job Title Assistant Professor, Agricultural Economics and Agribusiness Essential Job Functions Conducts a requisite number of classes; Teaches Lorman, Mississippi, United States",
-   "salary": "",
-   "source": "Chronicle of Higher Ed",
-   "score": 65.0,
-   "role": "Tenure-Track Faculty",
-   "synergy": false,
-   "is_agricultural": true,
-   "via_discipline": false,
-   "ag_strength": 0.727,
-   "tech_strength": 0.0,
-   "ag_areas": [
-    "Agriculture, Crop & Soil Science"
-   ],
-   "tech_areas": [],
-   "matched": {
-    "Agriculture, Crop & Soil Science": [
-     "Agriculture"
-    ]
-   },
-   "match_terms": [
-    "Agriculture"
-   ],
-   "areas": [
-    "Agriculture, Crop & Soil Science"
-   ],
-   "country": "United States",
-   "region": "North America",
-   "is_faculty": true,
-   "is_tenure_track": true,
-   "is_priority_country": false,
-   "is_government": false,
-   "priority": 2,
-   "id": "636b1f5c38a8e2f6",
-   "age_days": 120,
-   "also_on": [
-    "Inside Higher Ed"
-   ],
-   "first_seen": "2026-08-28T21:14:13.603256+00:00",
-   "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
   },
   {
    "title": "Professor of Bioinformatics with a focus on Animal Science and Veterinary Medicine",
@@ -3601,7 +3553,7 @@
    "is_government": false,
    "priority": 2,
    "id": "cf1568e2049da279",
-   "age_days": 7,
+   "age_days": 8,
    "carried_over": true,
    "is_new": false,
    "first_seen": "2026-12-18T16:26:30.386469+00:00",
@@ -3649,13 +3601,13 @@
    "is_government": false,
    "priority": 2,
    "id": "ce61472fe86fb47b",
-   "age_days": 16,
+   "age_days": 17,
    "also_on": [
     "Inside Higher Ed"
    ],
    "first_seen": "2026-12-11T03:42:10.648758+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Senior Lecturer / Associate Professor in Agribusiness - Horticultural Production and Science - NWAFU",
@@ -3698,7 +3650,7 @@
    "is_government": false,
    "priority": 2,
    "id": "b5ae349ee8f7d0da",
-   "age_days": 22,
+   "age_days": 23,
    "carried_over": true,
    "is_new": false,
    "first_seen": "2026-12-03T12:46:41.562692+00:00",
@@ -3746,7 +3698,7 @@
    "is_government": false,
    "priority": 2,
    "id": "80b3e8f0c814bdab",
-   "age_days": 22,
+   "age_days": 23,
    "carried_over": true,
    "is_new": false,
    "first_seen": "2026-12-03T12:46:41.562692+00:00",
@@ -3794,11 +3746,11 @@
    "is_government": false,
    "priority": 2,
    "id": "f589ea3bd0226d91",
-   "age_days": 39,
+   "age_days": 40,
    "also_on": [],
    "first_seen": "2026-11-16T20:37:36.967141+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Geological Sciences, Assistant Professor (Remote Sensing / GIS / Geospatial Technology)",
@@ -3843,11 +3795,11 @@
    "is_government": false,
    "priority": 2,
    "id": "4c3d557b9abf5de2",
-   "age_days": 17,
+   "age_days": 18,
    "also_on": [],
    "first_seen": "2026-12-08T22:01:17.350260+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Criminology (GIS and Spatial Analysis), Assistant Professor",
@@ -3890,11 +3842,11 @@
    "is_government": false,
    "priority": 2,
    "id": "f2783bab8d8a765d",
-   "age_days": 22,
+   "age_days": 23,
    "also_on": [],
    "first_seen": "2026-12-05T18:52:45.782015+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Assistant Professor in Coastal/Marine/Inland Water Remote Sensing and Geospatial Analysis",
@@ -3937,11 +3889,11 @@
    "is_government": false,
    "priority": 2,
    "id": "3ed5df2e23ede3bc",
-   "age_days": 51,
+   "age_days": 52,
    "also_on": [],
    "first_seen": "2026-11-04T18:08:49.957399+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Professor & Head, Dept. of Agricultural and Resource Economics",
@@ -3982,13 +3934,13 @@
    "is_government": false,
    "priority": 2,
    "id": "f4dc9f25959615a2",
-   "age_days": 8,
+   "age_days": 9,
    "also_on": [
     "Inside Higher Ed"
    ],
    "first_seen": "2026-12-16T20:01:19.007911+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Assistant/Associate Professor, Agriculture and Natural Resources Librarian (March 2027)",
@@ -4029,11 +3981,11 @@
    "is_government": false,
    "priority": 2,
    "id": "fc37d01bcd259769",
-   "age_days": 8,
+   "age_days": 9,
    "also_on": [],
    "first_seen": "2026-12-17T16:54:30.453145+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Assistant/Associate Professor, Agriculture and Natural Resources Librarian (March 2027)",
@@ -4074,11 +4026,11 @@
    "is_government": false,
    "priority": 2,
    "id": "eca4ff3d4191b99a",
-   "age_days": 9,
+   "age_days": 10,
    "also_on": [],
    "first_seen": "2026-12-17T16:54:30.453145+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Assistant/Associate/Full Professor of Precision Dairy Cattle Health",
@@ -4119,11 +4071,11 @@
    "is_government": false,
    "priority": 2,
    "id": "b29fee440ca30177",
-   "age_days": 10,
+   "age_days": 11,
    "also_on": [],
    "first_seen": "2026-12-15T07:51:39.266695+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Associate Professor of Biotechnology in Agriculture",
@@ -4164,11 +4116,11 @@
    "is_government": false,
    "priority": 2,
    "id": "e0bb41afa364113c",
-   "age_days": 11,
+   "age_days": 12,
    "also_on": [],
    "first_seen": "2026-12-16T04:50:10.209177+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Assistant/Associate/Full Professor - Crop Design",
@@ -4209,11 +4161,11 @@
    "is_government": false,
    "priority": 2,
    "id": "574b65c0177e7ae3",
-   "age_days": 20,
+   "age_days": 21,
    "also_on": [],
    "first_seen": "2026-12-05T18:52:45.782015+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Associate or Full Professor of Dairy Technology",
@@ -4254,11 +4206,11 @@
    "is_government": false,
    "priority": 2,
    "id": "e6a939a89ba5e485",
-   "age_days": 40,
+   "age_days": 41,
    "also_on": [],
    "first_seen": "2026-11-16T20:37:36.967141+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Assistant/Associate Professor of Turfgrass Science",
@@ -4299,11 +4251,11 @@
    "is_government": false,
    "priority": 2,
    "id": "f5c180b2c6e13e87",
-   "age_days": 41,
+   "age_days": 42,
    "also_on": [],
    "first_seen": "2026-11-14T16:41:34.398195+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Assistant or Associate Professor of Urban Landscape Entomology",
@@ -4344,11 +4296,11 @@
    "is_government": false,
    "priority": 2,
    "id": "10ba5018abf9344e",
-   "age_days": 44,
+   "age_days": 45,
    "also_on": [],
    "first_seen": "2026-11-11T18:00:01.049227+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Assistant/Associate Professor – Extension Agronomy",
@@ -4389,11 +4341,11 @@
    "is_government": false,
    "priority": 2,
    "id": "97b07753901c3f08",
-   "age_days": 52,
+   "age_days": 53,
    "also_on": [],
    "first_seen": "2026-11-03T17:58:27.422242+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Assistant/Associate Professor of Turfgrass Science",
@@ -4434,11 +4386,11 @@
    "is_government": false,
    "priority": 2,
    "id": "df67099fcb348d4d",
-   "age_days": 61,
+   "age_days": 62,
    "also_on": [],
    "first_seen": "2026-12-07T23:56:58.796348+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Andersons Endowed Chair in Agricultural Marketing, Trade, and Policy",
@@ -4479,7 +4431,7 @@
    "is_government": false,
    "priority": 2,
    "id": "77859edd32d90e31",
-   "age_days": 70,
+   "age_days": 71,
    "carried_over": true,
    "is_new": false,
    "first_seen": "2026-10-17T13:51:06.625452+00:00",
@@ -4525,11 +4477,11 @@
    "is_government": false,
    "priority": 2,
    "id": "f5b113fe77eb8075",
-   "age_days": 74,
+   "age_days": 75,
    "also_on": [],
    "first_seen": "2026-10-13T17:43:19.494546+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Assistant/Associate/Full Professor in Agricultural and Applied Economics",
@@ -4570,11 +4522,11 @@
    "is_government": false,
    "priority": 2,
    "id": "ad0824376942e67d",
-   "age_days": 106,
+   "age_days": 107,
    "also_on": [],
    "first_seen": "2026-09-11T14:33:13.841566+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Applied Geospatial Analysis, Assistant Professor",
@@ -4615,11 +4567,11 @@
    "is_government": false,
    "priority": 2,
    "id": "e17b9fb51d210e55",
-   "age_days": 32,
+   "age_days": 33,
    "also_on": [],
    "first_seen": "2026-11-23T22:09:43.214738+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Research Assistant Professor in Planetary Remote Sensing",
@@ -4660,11 +4612,11 @@
    "is_government": false,
    "priority": 2,
    "id": "0ce18990121e9222",
-   "age_days": 36,
+   "age_days": 37,
    "also_on": [],
    "first_seen": "2026-11-20T18:42:53.538860+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Assistant Professor of Marine/Coastal Remote Sensing",
@@ -4705,11 +4657,11 @@
    "is_government": false,
    "priority": 2,
    "id": "1633af34e5a780b6",
-   "age_days": 51,
+   "age_days": 52,
    "also_on": [],
    "first_seen": "2026-11-04T18:08:49.957399+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Assistant Professor in Geological Sciences Earth and Planetary Remote Sensing",
@@ -4750,11 +4702,11 @@
    "is_government": false,
    "priority": 2,
    "id": "f4e58928ee653420",
-   "age_days": 52,
+   "age_days": 53,
    "also_on": [],
    "first_seen": "2026-11-03T17:58:27.422242+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Assistant Professor of Geomatics – Cadastral Principles - Land Title, Boundaries, and Surveys",
@@ -4795,11 +4747,11 @@
    "is_government": false,
    "priority": 2,
    "id": "e72fab6a52d3280a",
-   "age_days": 52,
+   "age_days": 53,
    "also_on": [],
    "first_seen": "2026-11-03T17:58:27.422242+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Assistant Professor, Geospatial Engineering",
@@ -4840,11 +4792,11 @@
    "is_government": false,
    "priority": 2,
    "id": "48422386d2dcce95",
-   "age_days": 75,
+   "age_days": 76,
    "also_on": [],
    "first_seen": "2026-10-14T15:19:26.289336+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Assistant or Associate Professor in Remote Sensing",
@@ -4885,11 +4837,11 @@
    "is_government": false,
    "priority": 2,
    "id": "35fa34170633ce36",
-   "age_days": 51,
+   "age_days": 52,
    "also_on": [],
    "first_seen": "2026-11-04T18:08:49.957399+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Assistant or Associate Professor in Experimental Space Physics and Radar Remote Sensing",
@@ -4930,11 +4882,11 @@
    "is_government": false,
    "priority": 2,
    "id": "9ad39c67d392f5b0",
-   "age_days": 67,
+   "age_days": 68,
    "also_on": [],
    "first_seen": "2026-10-21T15:28:32.713416+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "(Full-time) Agriculture (Animal Science) Instructor",
@@ -4977,11 +4929,11 @@
    "is_government": false,
    "priority": 2,
    "id": "803ccd56229fada3",
-   "age_days": 21,
+   "age_days": 22,
    "also_on": [],
    "first_seen": "2026-12-04T19:19:16.170338+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Lecturer in Comparative Biomedical and One Health Sciences – Poultry Science",
@@ -5072,7 +5024,7 @@
    "is_government": false,
    "priority": 2,
    "id": "941bf4f96cc9de3e",
-   "age_days": 84,
+   "age_days": 85,
    "carried_over": true,
    "is_new": false,
    "first_seen": "2026-10-08T17:29:40.228009+00:00",
@@ -5118,11 +5070,11 @@
    "is_government": false,
    "priority": 2,
    "id": "792b1aba261f45a7",
-   "age_days": 7,
+   "age_days": 8,
    "also_on": [],
    "first_seen": "2026-12-19T15:33:15.252036+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Agricultural Sciences Instructor",
@@ -5163,11 +5115,11 @@
    "is_government": false,
    "priority": 2,
    "id": "8522b5d63ece1d9d",
-   "age_days": 14,
+   "age_days": 15,
    "also_on": [],
    "first_seen": "2026-12-13T02:09:04.933982+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Global Recruitment: School of Agriculture and Biotechnology, Sun Yat-sen University",
@@ -5208,11 +5160,11 @@
    "is_government": false,
    "priority": 2,
    "id": "db5b31c84e2c3feb",
-   "age_days": 16,
+   "age_days": 17,
    "also_on": [],
    "first_seen": "2026-12-10T01:01:57.426514+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Instructor, Agriculture",
@@ -5253,11 +5205,11 @@
    "is_government": false,
    "priority": 2,
    "id": "0dd3314b6989f2f8",
-   "age_days": 16,
+   "age_days": 17,
    "also_on": [],
    "first_seen": "2026-12-10T01:01:57.426514+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Instructor in Agricultural Production or Agriculture (Part-Time Pool)",
@@ -5298,13 +5250,13 @@
    "is_government": false,
    "priority": 2,
    "id": "a7d6cde418bfd7ee",
-   "age_days": 18,
+   "age_days": 19,
    "also_on": [
     "Inside Higher Ed"
    ],
    "first_seen": "2026-12-07T23:56:58.796348+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Instructor in Agricultural Production or Agriculture, Initial Focus: Vet Tech (Part-Time Pool)",
@@ -5345,13 +5297,13 @@
    "is_government": false,
    "priority": 2,
    "id": "a91cd77bd9b74a43",
-   "age_days": 18,
+   "age_days": 19,
    "also_on": [
     "Inside Higher Ed"
    ],
    "first_seen": "2026-12-07T23:56:58.796348+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Agriculture Instructor, Part-Time",
@@ -5393,10 +5345,11 @@
    "priority": 2,
    "id": "2869c2b5ed4a19bf",
    "age_days": 19,
-   "also_on": [],
-   "first_seen": "2026-12-07T23:56:58.796348+00:00",
+   "carried_over": true,
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "first_seen": "2026-12-07T23:56:58.796348+00:00",
+   "last_seen": "2026-12-25T17:19:05.475722+00:00",
+   "also_on": []
   },
   {
    "title": "Part-Time Sustainable Food and Agriculture Instructor",
@@ -5437,11 +5390,11 @@
    "is_government": false,
    "priority": 2,
    "id": "d0161d501c339294",
-   "age_days": 20,
+   "age_days": 21,
    "also_on": [],
    "first_seen": "2026-12-05T18:52:45.782015+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Lecturer in Comparative Biomedical and One Health Sciences – Poultry Science",
@@ -5482,11 +5435,11 @@
    "is_government": false,
    "priority": 2,
    "id": "4c9fd8ba01fd66fb",
-   "age_days": 20,
+   "age_days": 21,
    "also_on": [],
    "first_seen": "2026-12-06T18:49:52.381597+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Instructor of Horticultural Sciences/Coordinator of Local Foods Education Center",
@@ -5527,7 +5480,7 @@
    "is_government": false,
    "priority": 2,
    "id": "b889fd22f5e1e8e5",
-   "age_days": 24,
+   "age_days": 25,
    "carried_over": true,
    "is_new": false,
    "first_seen": "2026-12-03T12:46:41.562692+00:00",
@@ -5573,13 +5526,13 @@
    "is_government": false,
    "priority": 2,
    "id": "bd15a4201173ba5b",
-   "age_days": 42,
+   "age_days": 43,
    "also_on": [
     "Inside Higher Ed"
    ],
    "first_seen": "2026-11-14T16:41:34.398195+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Lecturer AY - Plant Sciences",
@@ -5620,11 +5573,11 @@
    "is_government": false,
    "priority": 2,
    "id": "f9c390ef40f37672",
-   "age_days": 46,
+   "age_days": 47,
    "also_on": [],
    "first_seen": "2026-11-10T18:03:41.423350+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Lecturer in Plant Science",
@@ -5665,11 +5618,11 @@
    "is_government": false,
    "priority": 2,
    "id": "9fdb3e672c2ec935",
-   "age_days": 56,
+   "age_days": 57,
    "also_on": [],
    "first_seen": "2026-10-30T16:47:06.145089+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Lecturer in Zoology or Animal Science",
@@ -5710,11 +5663,11 @@
    "is_government": false,
    "priority": 2,
    "id": "7ca728d0756d0715",
-   "age_days": 56,
+   "age_days": 57,
    "also_on": [],
    "first_seen": "2026-10-30T16:47:06.145089+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Lecturer - Agricultural and Resource Economics - College of Natural Resources",
@@ -5755,11 +5708,11 @@
    "is_government": false,
    "priority": 2,
    "id": "d414f2e829f95c3f",
-   "age_days": 83,
+   "age_days": 84,
    "also_on": [],
    "first_seen": "2026-10-02T16:21:19.729211+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "PT Geospatial Technology (GIST) Instructor",
@@ -5800,11 +5753,11 @@
    "is_government": false,
    "priority": 2,
    "id": "cce27530ce27f3ab",
-   "age_days": 46,
+   "age_days": 47,
    "also_on": [],
    "first_seen": "2026-11-10T18:03:41.423350+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Part-time and Limited Term Faculty Positions in Geospatial Sciences",
@@ -5845,11 +5798,11 @@
    "is_government": false,
    "priority": 2,
    "id": "175f45eac59b80b0",
-   "age_days": 61,
+   "age_days": 62,
    "also_on": [],
    "first_seen": "2026-10-26T16:53:05.100566+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Dean of the Jordan College of Agricultural Sciences & Technology",
@@ -5890,11 +5843,11 @@
    "is_government": false,
    "priority": 2,
    "id": "9d305971c3a2ed1a",
-   "age_days": 1,
+   "age_days": 2,
    "also_on": [],
    "first_seen": "2026-12-24T17:24:41.776790+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "DEAN OF AGRICULTURE",
@@ -5935,11 +5888,11 @@
    "is_government": false,
    "priority": 2,
    "id": "f8856a4edea7c53c",
-   "age_days": 14,
+   "age_days": 15,
    "also_on": [],
    "first_seen": "2026-12-12T03:33:18.531328+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Professor and Head-Department of Agricultural Leadership, Education and Communications",
@@ -5980,11 +5933,11 @@
    "is_government": false,
    "priority": 2,
    "id": "5237908e5af264fe",
-   "age_days": 14,
+   "age_days": 15,
    "also_on": [],
    "first_seen": "2026-12-11T03:42:10.648758+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Dean of Instruction - Agriculture, Culinary Arts, and Hospitality Pathways (BC)",
@@ -6025,11 +5978,11 @@
    "is_government": false,
    "priority": 2,
    "id": "6e8221f3e2d912bb",
-   "age_days": 20,
+   "age_days": 21,
    "also_on": [],
    "first_seen": "2026-12-04T19:19:16.170338+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Professor and Head- Department of Agricultural Leadership, Education, and Communications",
@@ -6070,7 +6023,7 @@
    "is_government": false,
    "priority": 2,
    "id": "7e83aa7b64e208eb",
-   "age_days": 30,
+   "age_days": 31,
    "carried_over": true,
    "is_new": false,
    "first_seen": "2026-11-25T20:04:15.453583+00:00",
@@ -6116,13 +6069,13 @@
    "is_government": false,
    "priority": 2,
    "id": "0a9bfcc1a81c6cac",
-   "age_days": 31,
+   "age_days": 32,
    "also_on": [
     "Inside Higher Ed"
    ],
    "first_seen": "2026-11-23T22:09:43.214738+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Dean of Agriculture and Built & Natural Environment",
@@ -6163,7 +6116,7 @@
    "is_government": false,
    "priority": 2,
    "id": "709b4d007a74fcdf",
-   "age_days": 35,
+   "age_days": 36,
    "carried_over": true,
    "is_new": false,
    "first_seen": "2026-11-20T18:42:53.538860+00:00",
@@ -6213,7 +6166,7 @@
    "also_on": [],
    "first_seen": "2026-11-11T18:00:01.049227+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Chair, Department of Agricultural Sciences",
@@ -6254,13 +6207,13 @@
    "is_government": false,
    "priority": 2,
    "id": "68b4164e60cbfa42",
-   "age_days": 51,
+   "age_days": 52,
    "also_on": [
     "Inside Higher Ed"
    ],
    "first_seen": "2026-11-05T18:10:59.354571+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Dean of the College of Agricultural and Life Sciences",
@@ -6301,11 +6254,11 @@
    "is_government": false,
    "priority": 2,
    "id": "c2e498654158afe1",
-   "age_days": 57,
+   "age_days": 58,
    "also_on": [],
    "first_seen": "2026-10-30T16:47:06.145089+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Collegiate Assistant Professor of Forestry",
@@ -6346,11 +6299,11 @@
    "is_government": false,
    "priority": 2,
    "id": "33dea60f0e2aecb6",
-   "age_days": 102,
+   "age_days": 103,
    "also_on": [],
    "first_seen": "2026-09-17T15:08:41.020226+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Lecturer AY - Nutrition and Food Science",
@@ -6391,11 +6344,11 @@
    "is_government": false,
    "priority": 2,
    "id": "71f06454ac3c5408",
-   "age_days": 46,
+   "age_days": 47,
    "also_on": [],
    "first_seen": "2026-11-10T18:03:41.423350+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Assistant Research Professor - Emerging Contaminants and Environmental Remediation",
@@ -6438,11 +6391,11 @@
    "is_government": false,
    "priority": 2,
    "id": "abc99088f0364b65",
-   "age_days": 38,
+   "age_days": 39,
    "also_on": [],
    "first_seen": "2026-11-18T18:57:42.215038+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Assistant Research Professor - Biocarbon and Biomaterials",
@@ -6485,59 +6438,11 @@
    "is_government": false,
    "priority": 2,
    "id": "103d447a82c1442c",
-   "age_days": 60,
+   "age_days": 61,
    "also_on": [],
    "first_seen": "2026-10-28T16:46:31.721258+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
-  },
-  {
-   "title": "Assistant Professor - Bioprocess Engineering",
-   "org": "Auburn University",
-   "location": "",
-   "url": "https://jobs.chronicle.com/job/38050854/assistant-professor-bioprocess-engineering/",
-   "posted": "2026-10-12T09:00:00+00:00",
-   "summary": "Competitive Salary: Auburn University: Job Description Overview A Assistant Professor, Bioprocess Engineering The Department of Biosystems Engineering ( <a href= Auburn, Alabama, United States",
-   "salary": "",
-   "source": "Chronicle of Higher Ed",
-   "score": 54.7,
-   "role": "Tenure-Track Faculty",
-   "synergy": false,
-   "is_agricultural": true,
-   "via_discipline": false,
-   "ag_strength": 0.505,
-   "tech_strength": 0.0,
-   "ag_areas": [
-    "Agricultural / Biosystems Engineering"
-   ],
-   "tech_areas": [],
-   "matched": {
-    "Agricultural / Biosystems Engineering": [
-     "Biosystems",
-     "Biosystems engineering"
-    ]
-   },
-   "match_terms": [
-    "Biosystems",
-    "Biosystems engineering"
-   ],
-   "areas": [
-    "Agricultural / Biosystems Engineering"
-   ],
-   "country": "United States",
-   "region": "North America",
-   "is_faculty": true,
-   "is_tenure_track": true,
-   "is_priority_country": false,
-   "is_government": false,
-   "priority": 2,
-   "id": "56cb7702df7554ee",
-   "age_days": 74,
-   "carried_over": true,
-   "is_new": false,
-   "first_seen": "2026-10-13T17:43:19.494546+00:00",
-   "last_seen": "2026-12-15T07:51:39.266695+00:00",
-   "also_on": []
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Assistant Professor- Hydrologic Systems Engineering -Fall 2027",
@@ -6576,11 +6481,11 @@
    "is_government": false,
    "priority": 2,
    "id": "7513077ff5588859",
-   "age_days": 11,
+   "age_days": 12,
    "also_on": [],
    "first_seen": "2026-12-15T07:51:39.266695+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Lecturer I, II, III, or Senior Lecturer - Forestry",
@@ -6625,7 +6530,7 @@
    "also_on": [],
    "first_seen": "2026-12-19T15:33:15.252036+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Associate Professor or Full-Professor of Circular Bioeconomy Systems",
@@ -6673,11 +6578,11 @@
    "is_government": false,
    "priority": 2,
    "id": "5068f0a79e688aef",
-   "age_days": 16,
+   "age_days": 17,
    "also_on": [],
    "first_seen": "2026-12-10T01:01:57.426514+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Associate Senior Lecturer (Assistant Professor) in Biological Control",
@@ -6722,7 +6627,7 @@
    "is_government": false,
    "priority": 2,
    "id": "c2d62b804f772296",
-   "age_days": 7,
+   "age_days": 8,
    "carried_over": true,
    "is_new": false,
    "first_seen": "2026-12-18T16:26:30.386469+00:00",
@@ -6766,11 +6671,11 @@
    "is_government": false,
    "priority": 2,
    "id": "b025801a937b8dd7",
-   "age_days": 32,
+   "age_days": 33,
    "also_on": [],
    "first_seen": "2026-11-23T22:09:43.214738+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Assistant or Associate Professor - Environmental Chemistry and Contaminant Hydrology",
@@ -6809,11 +6714,11 @@
    "is_government": false,
    "priority": 2,
    "id": "19267e2c6690a047",
-   "age_days": 37,
+   "age_days": 38,
    "also_on": [],
    "first_seen": "2026-11-19T19:06:04.535664+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Assistant or Associate Professor - Hydrology, Earth System Modeling, Watershed Science, and Water",
@@ -6854,11 +6759,11 @@
    "is_government": false,
    "priority": 2,
    "id": "5aec3b8c95795998",
-   "age_days": 85,
+   "age_days": 86,
    "also_on": [],
    "first_seen": "2026-10-05T19:22:29.623475+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Lecturer",
@@ -6901,58 +6806,11 @@
    "is_government": false,
    "priority": 2,
    "id": "c451b022b8adb17f",
-   "age_days": 44,
+   "age_days": 45,
    "also_on": [],
    "first_seen": "2026-11-12T18:30:15.091134+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
-  },
-  {
-   "title": "Assistant/Associate/Full Professor",
-   "org": "Mississippi State University",
-   "location": "",
-   "url": "https://jobs.chronicle.com/job/38030794/assistant-associate-full-professor/",
-   "posted": "2026-08-27T09:00:00+00:00",
-   "summary": "Competitive Salary: Mississippi State University: Position Function: The Department of Plant and Soil Sciences in the College of Agriculture and Life Sciences at Mississippi State University is Mississippi State, Mississippi, United States",
-   "salary": "",
-   "source": "Chronicle of Higher Ed",
-   "score": 50.5,
-   "role": "Professor / Senior Faculty",
-   "synergy": false,
-   "is_agricultural": true,
-   "via_discipline": false,
-   "ag_strength": 0.437,
-   "tech_strength": 0.0,
-   "ag_areas": [
-    "Agriculture, Crop & Soil Science"
-   ],
-   "tech_areas": [],
-   "matched": {
-    "Agriculture, Crop & Soil Science": [
-     "Agriculture",
-     "Soil"
-    ]
-   },
-   "match_terms": [
-    "Agriculture",
-    "Soil"
-   ],
-   "areas": [
-    "Agriculture, Crop & Soil Science"
-   ],
-   "country": "United States",
-   "region": "North America",
-   "is_faculty": true,
-   "is_tenure_track": false,
-   "is_priority_country": false,
-   "is_government": false,
-   "priority": 2,
-   "id": "abbca5ddf0d7e4c6",
-   "age_days": 120,
-   "also_on": [],
-   "first_seen": "2026-08-28T21:14:13.603256+00:00",
-   "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Postdoctoral Research Associate: AI, Data Science, and Intelligent Sensing for Agricultural, Food,",
@@ -7006,11 +6864,11 @@
    "is_government": false,
    "priority": 3,
    "id": "c370bbe37bbcd2b3",
-   "age_days": 95,
+   "age_days": 96,
    "also_on": [],
    "first_seen": "2026-10-01T17:06:29.295149+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Postdoctoral fellow in Multiparameter Chemical Imaging of Soil Hotspots",
@@ -7058,11 +6916,11 @@
    "is_government": false,
    "priority": 3,
    "id": "859c4510c8a339a6",
-   "age_days": 28,
+   "age_days": 29,
    "also_on": [],
    "first_seen": "2026-11-28T18:21:03.829847+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "COLCOM - Postdoctoral Researcher in Multimodal Crop Analysis & Fertilizer Optimization",
@@ -7116,11 +6974,11 @@
    "is_government": false,
    "priority": 3,
    "id": "68e854c0092ac3d0",
-   "age_days": 2,
+   "age_days": 3,
    "also_on": [],
    "first_seen": "2026-12-23T17:30:28.373331+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Postdoctoral Researcher in Agricultural Data Science (Full Time, Fixed Term until 30 April 2028)",
@@ -7168,11 +7026,11 @@
    "is_government": false,
    "priority": 3,
    "id": "56682d9e2b9470ae",
-   "age_days": 8,
+   "age_days": 9,
    "also_on": [],
    "first_seen": "2026-12-17T16:54:30.453145+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Postdoctoral Position In Controlled Environment Engineering (Energy And Thermal Systems Optimization, Precision Control, And Monitoring)",
@@ -7225,11 +7083,11 @@
    "is_government": false,
    "priority": 3,
    "id": "a68101997c151300",
-   "age_days": 20,
+   "age_days": 21,
    "also_on": [],
    "first_seen": "2026-12-08T22:01:17.350260+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "FSE PhD President's Doctoral Scholarship - Geospatial foundation modelling to improve agricultural monitoring in smallholder farming systems",
@@ -7285,7 +7143,7 @@
    "is_government": false,
    "priority": 3,
    "id": "3bb141b3db7f5281",
-   "age_days": 35,
+   "age_days": 36,
    "carried_over": true,
    "is_new": false,
    "first_seen": "2026-11-20T18:42:53.538860+00:00",
@@ -7341,11 +7199,11 @@
    "is_government": false,
    "priority": 3,
    "id": "4a82e129cf6a2352",
-   "age_days": 56,
+   "age_days": 57,
    "also_on": [],
    "first_seen": "2026-10-31T15:50:31.974430+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "SUSMAT-RC - Postdoc Position, Bio-based Materials for Sustainable Agriculture",
@@ -7392,11 +7250,11 @@
    "is_government": false,
    "priority": 3,
    "id": "ce08ce5b6747bbef",
-   "age_days": 2,
+   "age_days": 3,
    "also_on": [],
    "first_seen": "2026-12-23T17:30:28.373331+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Postdoc Fellow - GeoAI, Remote Sensing",
@@ -7444,11 +7302,11 @@
    "is_government": false,
    "priority": 3,
    "id": "a7730010f69a4146",
-   "age_days": 13,
+   "age_days": 14,
    "also_on": [],
    "first_seen": "2026-12-16T04:50:10.209177+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "CIRES / NOAA Chemical Sciences Laboratory, Post-Doctoral Associate or Research Scientist, Lidar Scientist",
@@ -7496,7 +7354,7 @@
    "is_government": false,
    "priority": 3,
    "id": "1663853ac2e39724",
-   "age_days": 22,
+   "age_days": 23,
    "carried_over": true,
    "is_new": false,
    "first_seen": "2026-12-08T22:01:17.350260+00:00",
@@ -7553,12 +7411,11 @@
    "is_government": false,
    "priority": 3,
    "id": "67a5b072b8706cfa",
-   "age_days": 29,
-   "carried_over": true,
-   "is_new": false,
+   "age_days": 30,
+   "also_on": [],
    "first_seen": "2026-11-26T19:45:25.183214+00:00",
-   "last_seen": "2026-12-18T16:26:30.386469+00:00",
-   "also_on": []
+   "is_new": false,
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Postdoc in AI/generative AI for Earth observation and decision support",
@@ -7617,7 +7474,7 @@
    "also_on": [],
    "first_seen": "2026-12-19T15:33:15.252036+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "ASARI - Postdoctoral Researcher in Aquaculture Systems and Seaweed Monitoring",
@@ -7666,7 +7523,7 @@
    "is_government": false,
    "priority": 3,
    "id": "3e00704c8ca8dfde",
-   "age_days": 2,
+   "age_days": 3,
    "carried_over": true,
    "is_new": false,
    "first_seen": "2026-12-23T17:30:28.373331+00:00",
@@ -7777,11 +7634,11 @@
    "is_government": false,
    "priority": 3,
    "id": "277ff2317ee6f9f1",
-   "age_days": 36,
+   "age_days": 37,
    "also_on": [],
    "first_seen": "2026-11-19T19:06:04.535664+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "ARC_AIR - Postdoctoral Position in Earth Observation, AI, and Territorial Sustainability",
@@ -7833,11 +7690,11 @@
    "is_government": false,
    "priority": 3,
    "id": "8be2d49523d94a79",
-   "age_days": 2,
+   "age_days": 3,
    "also_on": [],
    "first_seen": "2026-12-23T17:30:28.373331+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Postdoctoral Research Associate - Hydrology and Watershed Management (Forestry)",
@@ -7891,13 +7748,13 @@
    "is_government": false,
    "priority": 3,
    "id": "27d68b7ed8558cc5",
-   "age_days": 21,
+   "age_days": 22,
    "also_on": [
     "HigherEdJobs"
    ],
    "first_seen": "2026-12-10T01:01:57.426514+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Research Associate in Machine Learning & Remote Sensing of Icebergs and Ice Mélange",
@@ -7944,11 +7801,11 @@
    "is_government": false,
    "priority": 3,
    "id": "6c5ee8c5668838f1",
-   "age_days": 9,
+   "age_days": 10,
    "also_on": [],
    "first_seen": "2026-12-16T20:01:19.007911+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Research Fellow in Plant Science",
@@ -7996,11 +7853,11 @@
    "is_government": false,
    "priority": 3,
    "id": "c9dd13a07d714915",
-   "age_days": 15,
+   "age_days": 16,
    "also_on": [],
    "first_seen": "2026-12-11T03:42:10.648758+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Principal Ag. Technician(agricultural Tchn Prn)",
@@ -8049,7 +7906,7 @@
    "is_government": false,
    "priority": 3,
    "id": "41324eb2d7f090e2",
-   "age_days": 34,
+   "age_days": 35,
    "carried_over": true,
    "is_new": false,
    "first_seen": "2026-11-24T20:46:14.490643+00:00",
@@ -8101,11 +7958,11 @@
    "is_government": false,
    "priority": 3,
    "id": "cc7e1e5816067f3c",
-   "age_days": 10,
+   "age_days": 11,
    "also_on": [],
    "first_seen": "2026-12-16T20:01:19.007911+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Soil and Crop Sciences Research Scientist/Scholar I - Open Pool",
@@ -8150,7 +8007,7 @@
    "is_government": false,
    "priority": 3,
    "id": "ce105d805af0c9f6",
-   "age_days": 35,
+   "age_days": 36,
    "carried_over": true,
    "is_new": false,
    "first_seen": "2026-11-20T18:42:53.538860+00:00",
@@ -8198,11 +8055,11 @@
    "is_government": false,
    "priority": 3,
    "id": "2038299cf2316dd0",
-   "age_days": 1,
+   "age_days": 2,
    "also_on": [],
    "first_seen": "2026-12-24T17:24:41.776790+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Controlled Environment Lead - Plant Biology Institute",
@@ -8250,7 +8107,7 @@
    "is_government": false,
    "priority": 3,
    "id": "a342850dccb19fcc",
-   "age_days": 19,
+   "age_days": 20,
    "carried_over": true,
    "is_new": false,
    "first_seen": "2026-12-06T18:49:52.381597+00:00",
@@ -8300,11 +8157,11 @@
    "is_government": false,
    "priority": 3,
    "id": "964fecc54846e47b",
-   "age_days": 3,
+   "age_days": 4,
    "also_on": [],
    "first_seen": "2026-12-23T17:30:28.373331+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Postdoctoral Fellow in Economic Analysis of Nature Restoration Measures Across Different Farming ...",
@@ -8347,11 +8204,11 @@
    "is_government": false,
    "priority": 3,
    "id": "daa8085ab34c4f5c",
-   "age_days": 4,
+   "age_days": 5,
    "also_on": [],
    "first_seen": "2026-12-21T19:54:42.463805+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Postdoctoral Fellow in Economic Analysis of Nature Restoration Measures Across Different Farming Systems",
@@ -8394,11 +8251,11 @@
    "is_government": false,
    "priority": 3,
    "id": "91fb42c3d4687913",
-   "age_days": 63,
+   "age_days": 64,
    "also_on": [],
    "first_seen": "2026-10-24T14:05:42.099629+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Statewide Director, UC Sustainable Agriculture Research and Education Program (AP# 26-22)",
@@ -8445,11 +8302,11 @@
    "is_government": false,
    "priority": 3,
    "id": "fe76368803d90b39",
-   "age_days": 20,
+   "age_days": 21,
    "also_on": [],
    "first_seen": "2026-12-04T19:19:16.170338+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Chairperson, Department of Animal and Food Sciences, College of Agriculture and Natural Resources",
@@ -8496,11 +8353,11 @@
    "is_government": false,
    "priority": 3,
    "id": "f659fd33e8d02444",
-   "age_days": 52,
+   "age_days": 53,
    "also_on": [],
    "first_seen": "2026-11-03T17:58:27.422242+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Research Assistant / Associate in Geospatial Foundation Modelling",
@@ -8554,11 +8411,11 @@
    "is_government": false,
    "priority": 3,
    "id": "21f05650a43f1176",
-   "age_days": 3,
+   "age_days": 4,
    "also_on": [],
    "first_seen": "2026-12-22T17:39:35.214208+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Agricultural Engineer (Assistant/Associate Scientist)",
@@ -8599,11 +8456,11 @@
    "is_government": false,
    "priority": 3,
    "id": "d6004618304c4c44",
-   "age_days": 8,
+   "age_days": 9,
    "also_on": [],
    "first_seen": "2026-12-16T20:01:19.007911+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Agricultural/Food Scientist II",
@@ -8644,7 +8501,7 @@
    "is_government": false,
    "priority": 3,
    "id": "6a167bb9e09fff7c",
-   "age_days": 14,
+   "age_days": 15,
    "carried_over": true,
    "is_new": false,
    "first_seen": "2026-12-11T03:42:10.648758+00:00",
@@ -8696,11 +8553,11 @@
    "is_government": false,
    "priority": 3,
    "id": "d68fcbf9b915a3a4",
-   "age_days": 38,
+   "age_days": 39,
    "also_on": [],
    "first_seen": "2026-11-17T19:17:06.626658+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "z-Part-Time Adjunct Faculty Pool- Agricultural Technology",
@@ -8747,11 +8604,11 @@
    "is_government": false,
    "priority": 3,
    "id": "212efc5c165d0cd3",
-   "age_days": 39,
+   "age_days": 40,
    "also_on": [],
    "first_seen": "2026-11-17T19:17:06.626658+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "AgBS - Post-Doctoral in Modeling and Crop Yield Prediction in Africa",
@@ -8794,11 +8651,11 @@
    "is_government": false,
    "priority": 3,
    "id": "995efec68dff8f04",
-   "age_days": 2,
+   "age_days": 3,
    "also_on": [],
    "first_seen": "2026-12-23T17:30:28.373331+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Postdoc in plant genomics and sustainable nitrogen use at Department of Agroecology, Aarhus University",
@@ -8841,11 +8698,11 @@
    "is_government": false,
    "priority": 3,
    "id": "99bf77e02a97ddf9",
-   "age_days": 8,
+   "age_days": 9,
    "also_on": [],
    "first_seen": "2026-12-17T16:54:30.453145+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Postdoc in Sustainable Agricultural Systems and Nutrient Management within Planetary Boundaries a...",
@@ -8888,11 +8745,11 @@
    "is_government": false,
    "priority": 3,
    "id": "49028b49ec08afd8",
-   "age_days": 16,
+   "age_days": 17,
    "also_on": [],
    "first_seen": "2026-12-10T01:01:57.426514+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Post-Doctoral Associate - Switchgrass and Turfgrass Disease Management",
@@ -8935,11 +8792,11 @@
    "is_government": false,
    "priority": 3,
    "id": "60481cfee743539a",
-   "age_days": 20,
+   "age_days": 21,
    "also_on": [],
    "first_seen": "2026-12-05T18:52:45.782015+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Post-Doctoral Associate (# 377303)",
@@ -8986,11 +8843,12 @@
    "is_government": false,
    "priority": 3,
    "id": "8be2229f68925be1",
-   "age_days": 29,
-   "also_on": [],
-   "first_seen": "2026-11-26T19:45:25.183214+00:00",
+   "age_days": 30,
+   "carried_over": true,
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "first_seen": "2026-11-26T19:45:25.183214+00:00",
+   "last_seen": "2026-12-25T17:19:05.475722+00:00",
+   "also_on": []
   },
   {
    "title": "Postdoctoral researcher in One Crop Health",
@@ -9033,11 +8891,11 @@
    "is_government": false,
    "priority": 3,
    "id": "90f7a9980a631120",
-   "age_days": 35,
+   "age_days": 36,
    "also_on": [],
    "first_seen": "2026-11-20T18:42:53.538860+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Postdoctoral researcher in One Crop Health",
@@ -9080,7 +8938,7 @@
    "is_government": false,
    "priority": 3,
    "id": "7d1026a2786c519d",
-   "age_days": 35,
+   "age_days": 36,
    "carried_over": true,
    "is_new": false,
    "first_seen": "2026-11-20T18:42:53.538860+00:00",
@@ -9128,7 +8986,7 @@
    "is_government": false,
    "priority": 3,
    "id": "469ca9697e5bbdc6",
-   "age_days": 52,
+   "age_days": 53,
    "carried_over": true,
    "is_new": false,
    "first_seen": "2026-11-03T17:58:27.422242+00:00",
@@ -9180,11 +9038,11 @@
    "is_government": false,
    "priority": 3,
    "id": "8ba8effc743ea8bd",
-   "age_days": 57,
+   "age_days": 58,
    "also_on": [],
    "first_seen": "2026-10-29T17:02:13.519627+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "SUSMAT RC - Post-Doc in Development of Multifunctional Hydrogels for Agricultural Applications",
@@ -9225,11 +9083,11 @@
    "is_government": false,
    "priority": 3,
    "id": "04dd77ff55597509",
-   "age_days": 2,
+   "age_days": 3,
    "also_on": [],
    "first_seen": "2026-12-23T17:30:28.373331+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "ARC_AIR - Postdoctoral Research Position in Agricultural Emissions Monitoring",
@@ -9270,11 +9128,11 @@
    "is_government": false,
    "priority": 3,
    "id": "bd867bc49a09b301",
-   "age_days": 2,
+   "age_days": 3,
    "also_on": [],
    "first_seen": "2026-12-23T17:30:28.373331+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "ASARI - Postdoc in Soil Microbiology",
@@ -9315,11 +9173,11 @@
    "is_government": false,
    "priority": 3,
    "id": "21bb584a14003f97",
-   "age_days": 2,
+   "age_days": 3,
    "also_on": [],
    "first_seen": "2026-12-23T17:30:28.373331+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "COLCOM - Postdoctoral Fellow Position in Omics and Soil Microbiome Research",
@@ -9360,11 +9218,11 @@
    "is_government": false,
    "priority": 3,
    "id": "5bbc1422644abe69",
-   "age_days": 2,
+   "age_days": 3,
    "also_on": [],
    "first_seen": "2026-12-23T17:30:28.373331+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "GSMI - Postdoctoral Researcher in Plant Ecology & Soil-Plant Interactions in Vegetated Photovolt",
@@ -9405,11 +9263,11 @@
    "is_government": false,
    "priority": 3,
    "id": "93ca7989f6b2aea7",
-   "age_days": 2,
+   "age_days": 3,
    "also_on": [],
    "first_seen": "2026-12-23T17:30:28.373331+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Postdoc in plant genomics and sustainable nitrogen use at Department of Agroecology, Aarhus Unive...",
@@ -9450,11 +9308,11 @@
    "is_government": false,
    "priority": 3,
    "id": "0bc5354c8f111d88",
-   "age_days": 9,
+   "age_days": 10,
    "also_on": [],
    "first_seen": "2026-12-16T20:01:19.007911+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Postdoctoral Research Associate in Socioeconomics of UK Farm Transformation",
@@ -9495,11 +9353,11 @@
    "is_government": false,
    "priority": 3,
    "id": "a7db4005fe67f820",
-   "age_days": 9,
+   "age_days": 10,
    "also_on": [],
    "first_seen": "2026-12-16T20:01:19.007911+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Postdoc in Gene Editing and Molecular Biotechnology for Biofortification of Maize at Department of Agroecology, Aarhus University",
@@ -9540,57 +9398,11 @@
    "is_government": false,
    "priority": 3,
    "id": "131e8a78c7896a32",
-   "age_days": 21,
+   "age_days": 22,
    "also_on": [],
    "first_seen": "2026-12-04T19:19:16.170338+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
-  },
-  {
-   "title": "Postdoctoral Research Associate - Davis College of Agriculture and Natural Resources",
-   "org": "West Virginia University",
-   "location": "",
-   "url": "https://jobs.chronicle.com/job/38072475/postdoctoral-research-associate-davis-college-of-agriculture-and-natural-resources/",
-   "posted": "2026-12-01T10:00:00+00:00",
-   "summary": "Competitive Salary: West Virginia University: Postdoctoral Research Associate Davis College of Agriculture and Natural Resources Division for Land-Grant Engagement West Virginia University Morgantown, West Virginia, United States",
-   "salary": "",
-   "source": "Chronicle of Higher Ed",
-   "score": 56.6,
-   "role": "Postdoctoral",
-   "synergy": false,
-   "is_agricultural": true,
-   "via_discipline": false,
-   "ag_strength": 0.727,
-   "tech_strength": 0.0,
-   "ag_areas": [
-    "Agriculture, Crop & Soil Science"
-   ],
-   "tech_areas": [],
-   "matched": {
-    "Agriculture, Crop & Soil Science": [
-     "Agriculture"
-    ]
-   },
-   "match_terms": [
-    "Agriculture"
-   ],
-   "areas": [
-    "Agriculture, Crop & Soil Science"
-   ],
-   "country": "United States",
-   "region": "North America",
-   "is_faculty": false,
-   "is_tenure_track": false,
-   "is_priority_country": false,
-   "is_government": false,
-   "priority": 3,
-   "id": "5e1346e874cf81a7",
-   "age_days": 24,
-   "carried_over": true,
-   "is_new": false,
-   "first_seen": "2026-12-03T12:46:41.562692+00:00",
-   "last_seen": "2026-12-15T07:51:39.266695+00:00",
-   "also_on": []
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "CAES - Postdoc in Soil Molecular Biology and Microbial Diversity",
@@ -9631,11 +9443,12 @@
    "is_government": false,
    "priority": 3,
    "id": "06640dddbfeec955",
-   "age_days": 29,
-   "also_on": [],
-   "first_seen": "2026-12-16T20:01:19.007911+00:00",
+   "age_days": 30,
+   "carried_over": true,
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "first_seen": "2026-12-16T20:01:19.007911+00:00",
+   "last_seen": "2026-12-25T17:19:05.475722+00:00",
+   "also_on": []
   },
   {
    "title": "Post Doctoral Researcher, Department of Plant and Soil Sciences",
@@ -9676,11 +9489,11 @@
    "is_government": false,
    "priority": 3,
    "id": "ad14d71727469846",
-   "age_days": 52,
+   "age_days": 53,
    "also_on": [],
    "first_seen": "2026-11-03T17:58:27.422242+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Post Doctoral Research Associate- Soil and Water Conservation",
@@ -9721,11 +9534,11 @@
    "is_government": false,
    "priority": 3,
    "id": "5da55fe5730f96cb",
-   "age_days": 59,
+   "age_days": 60,
    "also_on": [],
    "first_seen": "2026-10-28T16:46:31.721258+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Post Doctoral Fellow – Social Scientist in Agriculture and Digital Technologies",
@@ -9766,11 +9579,11 @@
    "is_government": false,
    "priority": 3,
    "id": "3b6a18a8b011938b",
-   "age_days": 67,
+   "age_days": 68,
    "also_on": [],
    "first_seen": "2026-10-21T15:28:32.713416+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Senior Principal Scientist, Rodent Metabolic Phenotyping Core",
@@ -9811,11 +9624,11 @@
    "is_government": false,
    "priority": 3,
    "id": "64029b78a0c6ed14",
-   "age_days": 2,
+   "age_days": 3,
    "also_on": [],
    "first_seen": "2026-12-22T17:39:35.214208+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Hourly Pooled - Greenhouse Tech, Science Institute",
@@ -9864,13 +9677,13 @@
    "is_government": false,
    "priority": 3,
    "id": "5eb04b2e7f9e7970",
-   "age_days": 7,
+   "age_days": 8,
    "also_on": [
     "Chronicle of Higher Ed"
    ],
    "first_seen": "2026-12-18T16:26:30.386469+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Research Fellow in LiDAR Systems Engineering & Spatial Analytics",
@@ -9911,11 +9724,11 @@
    "is_government": false,
    "priority": 3,
    "id": "7afb6401651e4315",
-   "age_days": 18,
+   "age_days": 19,
    "also_on": [],
    "first_seen": "2026-12-07T23:56:58.796348+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Temporary Field/Greenhouse Assistant",
@@ -9964,11 +9777,11 @@
    "is_government": false,
    "priority": 3,
    "id": "3b9ec292bf197c27",
-   "age_days": 20,
+   "age_days": 21,
    "also_on": [],
    "first_seen": "2026-12-05T18:52:45.782015+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Temporary Lab/Greenhouse Assistant - Raymer",
@@ -10017,11 +9830,11 @@
    "is_government": false,
    "priority": 3,
    "id": "fac9c827b2139682",
-   "age_days": 20,
+   "age_days": 21,
    "also_on": [],
    "first_seen": "2026-12-05T18:52:45.782015+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "1-year postdoc on Modelling biodiversity with remote sensing",
@@ -10062,11 +9875,11 @@
    "is_government": false,
    "priority": 3,
    "id": "183dbb8d713ee37d",
-   "age_days": 7,
+   "age_days": 8,
    "also_on": [],
    "first_seen": "2026-12-18T16:26:30.386469+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "1-year postdoc on Modelling biodiversity with remote sensing",
@@ -10107,11 +9920,11 @@
    "is_government": false,
    "priority": 3,
    "id": "3e3ce34e335895b8",
-   "age_days": 8,
+   "age_days": 9,
    "also_on": [],
    "first_seen": "2026-12-18T16:26:30.386469+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "CIRES / NOAA Chemical Sciences Laboratory, Post-Doctoral Associate or Research Scientist, Lidar",
@@ -10152,7 +9965,7 @@
    "is_government": false,
    "priority": 3,
    "id": "5a559a40b53bd5ed",
-   "age_days": 22,
+   "age_days": 23,
    "carried_over": true,
    "is_new": false,
    "first_seen": "2026-12-04T19:19:16.170338+00:00",
@@ -10204,11 +10017,11 @@
    "is_government": false,
    "priority": 3,
    "id": "60876a2a1cd60d3b",
-   "age_days": 2,
+   "age_days": 3,
    "also_on": [],
    "first_seen": "2026-12-23T17:30:28.373331+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "ASARI - Postdoctoral Researcher in Biodiesel Production from Biomass",
@@ -10255,11 +10068,11 @@
    "is_government": false,
    "priority": 3,
    "id": "504d7fd491c28d18",
-   "age_days": 2,
+   "age_days": 3,
    "also_on": [],
    "first_seen": "2026-12-23T17:30:28.373331+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "ASARI - Postdoctoral Researcher in Cell Biology",
@@ -10306,7 +10119,7 @@
    "is_government": false,
    "priority": 3,
    "id": "466423cfe76dd2df",
-   "age_days": 10,
+   "age_days": 11,
    "carried_over": true,
    "is_new": false,
    "first_seen": "2026-12-16T20:01:19.007911+00:00",
@@ -10361,11 +10174,11 @@
    "is_government": false,
    "priority": 3,
    "id": "c0a00f8b68a28d33",
-   "age_days": 28,
+   "age_days": 29,
    "also_on": [],
    "first_seen": "2026-11-28T18:21:03.829847+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Postdoctoral Fellow in Transport, Urban Environment and Spatial Data Science",
@@ -10406,7 +10219,7 @@
    "is_government": false,
    "priority": 3,
    "id": "829362310414e1c2",
-   "age_days": 24,
+   "age_days": 25,
    "carried_over": true,
    "is_new": false,
    "first_seen": "2026-12-02T08:09:21.592315+00:00",
@@ -10452,11 +10265,11 @@
    "is_government": false,
    "priority": 3,
    "id": "c5019c2caf336d8e",
-   "age_days": 65,
+   "age_days": 66,
    "also_on": [],
    "first_seen": "2026-10-22T15:27:25.245160+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Federal Work Study - Soil & Water Lab",
@@ -10503,11 +10316,11 @@
    "is_government": false,
    "priority": 3,
    "id": "531982d28f370c9a",
-   "age_days": 20,
+   "age_days": 21,
    "also_on": [],
    "first_seen": "2026-12-05T18:52:45.782015+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Postdoctoral Research Associate - Forest Biometrics",
@@ -10554,11 +10367,11 @@
    "is_government": false,
    "priority": 3,
    "id": "23a61595a0c0f215",
-   "age_days": 23,
+   "age_days": 24,
    "also_on": [],
    "first_seen": "2026-12-04T19:19:16.170338+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Post Doctoral Fellow",
@@ -10605,11 +10418,11 @@
    "is_government": false,
    "priority": 3,
    "id": "b6722167b8aad392",
-   "age_days": 30,
+   "age_days": 31,
    "also_on": [],
    "first_seen": "2026-11-25T20:04:15.453583+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Forestry Technician Seasonal Hourly 6 Month Fort McCoy, Wisconsin",
@@ -10658,11 +10471,11 @@
    "is_government": false,
    "priority": 3,
    "id": "7b1ca0157d21078f",
-   "age_days": 16,
+   "age_days": 17,
    "also_on": [],
    "first_seen": "2026-12-10T01:01:57.426514+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "PhD Studentship - Exploiting InSAR Loop Closure for Monitoring Soil Moisture and Vegetation Dynamics",
@@ -10709,11 +10522,11 @@
    "is_government": false,
    "priority": 3,
    "id": "3a9d416a536a00d3",
-   "age_days": 42,
+   "age_days": 43,
    "also_on": [],
    "first_seen": "2026-11-13T17:57:41.288057+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Research Associate (Multi-modal GeoAI for Tropical Forest Biomass Modeling)",
@@ -10754,11 +10567,11 @@
    "is_government": false,
    "priority": 3,
    "id": "f840dbc37cacc954",
-   "age_days": 27,
+   "age_days": 28,
    "also_on": [],
    "first_seen": "2026-11-29T18:49:03.571075+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Research Scientist-Silviculture/Forest Economics",
@@ -10801,7 +10614,7 @@
    "is_government": false,
    "priority": 3,
    "id": "3a79572af3bdf89f",
-   "age_days": 37,
+   "age_days": 38,
    "carried_over": true,
    "is_new": false,
    "first_seen": "2026-11-19T19:06:04.535664+00:00",
@@ -10854,11 +10667,11 @@
    "is_government": false,
    "priority": 3,
    "id": "ab19f05d6780e5f4",
-   "age_days": 2,
+   "age_days": 3,
    "also_on": [],
    "first_seen": "2026-12-23T17:30:28.373331+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Postdoctoral Research Scientist: GeoAI for Wetland Methane and Carbon Monitoring",
@@ -10904,11 +10717,11 @@
    "is_government": false,
    "priority": 3,
    "id": "8c324c40c0584aa7",
-   "age_days": 14,
+   "age_days": 15,
    "also_on": [],
    "first_seen": "2026-12-12T03:33:18.531328+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Part-Time Instructor | Geomatics",
@@ -10956,11 +10769,11 @@
    "is_government": false,
    "priority": 3,
    "id": "7da564c8986a85b8",
-   "age_days": 95,
+   "age_days": 96,
    "also_on": [],
    "first_seen": "2026-09-22T15:06:24.296254+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Dairy Industry Applications Program Manager",
@@ -11005,11 +10818,11 @@
    "is_government": false,
    "priority": 3,
    "id": "d0d778d370fc6a86",
-   "age_days": 2,
+   "age_days": 3,
    "also_on": [],
    "first_seen": "2026-12-24T17:24:41.776790+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Technical Assistant II (Assistant Livestock Barn Manager)",
@@ -11054,11 +10867,11 @@
    "is_government": false,
    "priority": 3,
    "id": "0bfba63092e98a6c",
-   "age_days": 10,
+   "age_days": 11,
    "also_on": [],
    "first_seen": "2026-12-16T20:01:19.007911+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Assistant Manager - Dairy Barn",
@@ -11103,11 +10916,11 @@
    "is_government": false,
    "priority": 3,
    "id": "892015bfdff0edef",
-   "age_days": 13,
+   "age_days": 14,
    "also_on": [],
    "first_seen": "2026-12-16T04:50:10.209177+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Dairy Farm Assistant - Temporary",
@@ -11152,11 +10965,11 @@
    "is_government": false,
    "priority": 3,
    "id": "6b6c6439187a2dc0",
-   "age_days": 15,
+   "age_days": 16,
    "also_on": [],
    "first_seen": "2026-12-11T03:42:10.648758+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Assistant Extension Agent - Farm & Consumer Food Safety",
@@ -11203,11 +11016,11 @@
    "is_government": false,
    "priority": 3,
    "id": "7e8f18dba2eb1567",
-   "age_days": 21,
+   "age_days": 22,
    "also_on": [],
    "first_seen": "2026-12-04T19:19:16.170338+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Poultry Farm Animal Care Technologist",
@@ -11252,11 +11065,11 @@
    "is_government": false,
    "priority": 3,
    "id": "f021d0ab009e9af7",
-   "age_days": 24,
+   "age_days": 25,
    "also_on": [],
    "first_seen": "2026-12-03T12:46:41.562692+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "CALS- Milk Plant Worker S06- Cornell Dairy Plant",
@@ -11301,7 +11114,7 @@
    "is_government": false,
    "priority": 3,
    "id": "f966bf3f1f0dd7d8",
-   "age_days": 34,
+   "age_days": 35,
    "carried_over": true,
    "is_new": false,
    "first_seen": "2026-11-21T17:43:07.711014+00:00",
@@ -11351,7 +11164,7 @@
    "is_government": false,
    "priority": 3,
    "id": "fd1ee68006ebdc59",
-   "age_days": 36,
+   "age_days": 37,
    "carried_over": true,
    "is_new": false,
    "first_seen": "2026-11-20T18:42:53.538860+00:00",
@@ -11401,11 +11214,12 @@
    "is_government": false,
    "priority": 3,
    "id": "851bbbd210a7f33f",
-   "age_days": 37,
-   "also_on": [],
-   "first_seen": "2026-11-19T19:06:04.535664+00:00",
+   "age_days": 38,
+   "carried_over": true,
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "first_seen": "2026-11-19T19:06:04.535664+00:00",
+   "last_seen": "2026-12-25T17:19:05.475722+00:00",
+   "also_on": []
   },
   {
    "title": "Plant Pathologist",
@@ -11450,11 +11264,12 @@
    "is_government": false,
    "priority": 3,
    "id": "8a8eecd94c9b89b0",
-   "age_days": 37,
-   "also_on": [],
-   "first_seen": "2026-11-19T19:06:04.535664+00:00",
+   "age_days": 38,
+   "carried_over": true,
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "first_seen": "2026-11-19T19:06:04.535664+00:00",
+   "last_seen": "2026-12-25T17:19:05.475722+00:00",
+   "also_on": []
   },
   {
    "title": "Aquaculture Apprentice at Happy Trout Pet Treats - Temporary Agricultural Worker - Hudson, NY",
@@ -11499,7 +11314,7 @@
    "is_government": false,
    "priority": 3,
    "id": "91f7b151b49b8367",
-   "age_days": 38,
+   "age_days": 39,
    "carried_over": true,
    "is_new": false,
    "first_seen": "2026-11-19T19:06:04.535664+00:00",
@@ -11549,7 +11364,7 @@
    "is_government": false,
    "priority": 3,
    "id": "bffea8beb36a23a4",
-   "age_days": 38,
+   "age_days": 39,
    "carried_over": true,
    "is_new": false,
    "first_seen": "2026-11-20T18:42:53.538860+00:00",
@@ -11599,7 +11414,7 @@
    "is_government": false,
    "priority": 3,
    "id": "45fedb6262d58354",
-   "age_days": 38,
+   "age_days": 39,
    "carried_over": true,
    "is_new": false,
    "first_seen": "2026-11-20T18:42:53.538860+00:00",
@@ -11647,11 +11462,11 @@
    "is_government": false,
    "priority": 3,
    "id": "c593c98d577dec52",
-   "age_days": 2,
+   "age_days": 3,
    "also_on": [],
    "first_seen": "2026-12-24T17:24:41.776790+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Mgr,Farm Ranch",
@@ -11694,11 +11509,11 @@
    "is_government": false,
    "priority": 3,
    "id": "16b85ef496ab4a14",
-   "age_days": 6,
+   "age_days": 7,
    "also_on": [],
    "first_seen": "2026-12-19T15:33:15.252036+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "College Farm Six-Month Apprenticeship-1",
@@ -11741,11 +11556,11 @@
    "is_government": false,
    "priority": 3,
    "id": "bc5ef59ecdf72578",
-   "age_days": 7,
+   "age_days": 8,
    "also_on": [],
    "first_seen": "2026-12-19T15:33:15.252036+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Seasonal Agricultural Worker",
@@ -11788,11 +11603,11 @@
    "is_government": false,
    "priority": 3,
    "id": "e15a678db9898ed8",
-   "age_days": 8,
+   "age_days": 9,
    "also_on": [],
    "first_seen": "2026-12-19T15:33:15.252036+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "County Extension Agent - Agriculture",
@@ -11835,11 +11650,11 @@
    "is_government": false,
    "priority": 3,
    "id": "dc36a325b85018f8",
-   "age_days": 8,
+   "age_days": 9,
    "also_on": [],
    "first_seen": "2026-12-18T16:26:30.386469+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Farmer Training Program (Old Fort)",
@@ -11882,11 +11697,11 @@
    "is_government": false,
    "priority": 3,
    "id": "6e0941896c5c39c1",
-   "age_days": 8,
+   "age_days": 9,
    "also_on": [],
    "first_seen": "2026-12-19T15:33:15.252036+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Extension Agent, Agriculture and Natural Resources/Renville County",
@@ -11929,11 +11744,11 @@
    "is_government": false,
    "priority": 3,
    "id": "b69a7bd823c75540",
-   "age_days": 8,
+   "age_days": 9,
    "also_on": [],
    "first_seen": "2026-12-18T16:26:30.386469+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Agricultural Equipment Operator I or Agricultural Equipment Operator II",
@@ -11976,13 +11791,13 @@
    "is_government": false,
    "priority": 3,
    "id": "3ed4233ea163f40a",
-   "age_days": 13,
+   "age_days": 14,
    "also_on": [
     "Chronicle of Higher Ed"
    ],
    "first_seen": "2026-12-16T04:50:10.209177+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Manager Farm and Ranch",
@@ -12025,11 +11840,11 @@
    "is_government": false,
    "priority": 3,
    "id": "0cade229191413ea",
-   "age_days": 13,
+   "age_days": 14,
    "also_on": [],
    "first_seen": "2026-12-16T04:50:10.209177+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Agriculture Associate II - Thompson Research Farm",
@@ -12072,11 +11887,11 @@
    "is_government": false,
    "priority": 3,
    "id": "dc7a1ff6577caa17",
-   "age_days": 15,
+   "age_days": 16,
    "also_on": [],
    "first_seen": "2026-12-12T03:33:18.531328+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Research Farm Technician II",
@@ -12119,11 +11934,11 @@
    "is_government": false,
    "priority": 3,
    "id": "a3ac3e0b2c78b8af",
-   "age_days": 16,
+   "age_days": 17,
    "also_on": [],
    "first_seen": "2026-12-11T03:42:10.648758+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Lead Farm Technician",
@@ -12166,11 +11981,11 @@
    "is_government": false,
    "priority": 3,
    "id": "43985546e2436ce7",
-   "age_days": 17,
+   "age_days": 18,
    "also_on": [],
    "first_seen": "2026-12-10T01:01:57.426514+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Temporary Turfgrass Lab/Field Assistant, Griffin",
@@ -12215,11 +12030,11 @@
    "is_government": false,
    "priority": 3,
    "id": "1dc1fe3ce065e197",
-   "age_days": 20,
+   "age_days": 21,
    "also_on": [],
    "first_seen": "2026-12-05T18:52:45.782015+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Temporary Turfgrass Lab/Field Assistant - Walt",
@@ -12264,11 +12079,11 @@
    "is_government": false,
    "priority": 3,
    "id": "861b3f02f82725f0",
-   "age_days": 20,
+   "age_days": 21,
    "also_on": [],
    "first_seen": "2026-12-05T18:52:45.782015+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Turfgrass Field/Lab Assist - Waltz",
@@ -12313,11 +12128,11 @@
    "is_government": false,
    "priority": 3,
    "id": "d84e656f2bea0b8d",
-   "age_days": 20,
+   "age_days": 21,
    "also_on": [],
    "first_seen": "2026-12-05T18:52:45.782015+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Assistant Extension Agent - Farm & Consumer Food Safety (#0085532)",
@@ -12360,11 +12175,11 @@
    "is_government": false,
    "priority": 3,
    "id": "39e3ae16d08be3ee",
-   "age_days": 21,
+   "age_days": 22,
    "also_on": [],
    "first_seen": "2026-12-05T18:52:45.782015+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Farm Foreman II - Edna, TX",
@@ -12407,11 +12222,11 @@
    "is_government": false,
    "priority": 3,
    "id": "b18ff329cce7720b",
-   "age_days": 22,
+   "age_days": 23,
    "also_on": [],
    "first_seen": "2026-12-08T22:01:17.350260+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Vegetable Farm Hand BS4972",
@@ -12454,7 +12269,7 @@
    "is_government": false,
    "priority": 3,
    "id": "83b77c795ac3a561",
-   "age_days": 22,
+   "age_days": 23,
    "carried_over": true,
    "is_new": false,
    "first_seen": "2026-12-03T12:46:41.562692+00:00",
@@ -12502,11 +12317,11 @@
    "is_government": false,
    "priority": 3,
    "id": "91b40bcc437e2051",
-   "age_days": 25,
+   "age_days": 26,
    "also_on": [],
    "first_seen": "2026-12-02T08:09:21.592315+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Farmer",
@@ -12549,7 +12364,7 @@
    "is_government": false,
    "priority": 3,
    "id": "c81783508908946e",
-   "age_days": 29,
+   "age_days": 30,
    "carried_over": true,
    "is_new": false,
    "first_seen": "2026-11-26T19:45:25.183214+00:00",
@@ -12597,7 +12412,7 @@
    "is_government": false,
    "priority": 3,
    "id": "2a7304e6182f88ff",
-   "age_days": 37,
+   "age_days": 38,
    "carried_over": true,
    "is_new": false,
    "first_seen": "2026-11-19T19:06:04.535664+00:00",
@@ -12645,7 +12460,7 @@
    "is_government": false,
    "priority": 3,
    "id": "7fc6377039b577a2",
-   "age_days": 37,
+   "age_days": 38,
    "carried_over": true,
    "is_new": false,
    "first_seen": "2026-11-19T19:06:04.535664+00:00",
@@ -12693,7 +12508,7 @@
    "is_government": false,
    "priority": 3,
    "id": "e26f2a6c33e9f0f3",
-   "age_days": 38,
+   "age_days": 39,
    "carried_over": true,
    "is_new": false,
    "first_seen": "2026-11-18T18:57:42.215038+00:00",
@@ -12741,11 +12556,11 @@
    "is_government": false,
    "priority": 3,
    "id": "bdf59f22bbd8c3c3",
-   "age_days": 6,
+   "age_days": 7,
    "also_on": [],
    "first_seen": "2026-12-20T15:46:17.662398+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Doctoral Grad Research Asst",
@@ -12840,11 +12655,11 @@
    "is_government": false,
    "priority": 3,
    "id": "c3e4a9e418dd585b",
-   "age_days": 15,
+   "age_days": 16,
    "also_on": [],
    "first_seen": "2026-12-10T01:01:57.426514+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Farm Operations Professional I - Chavez (1)",
@@ -12887,11 +12702,11 @@
    "is_government": false,
    "priority": 3,
    "id": "56c166e5f4230813",
-   "age_days": 20,
+   "age_days": 21,
    "also_on": [],
    "first_seen": "2026-12-05T18:52:45.782015+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Agricultural Specialist- Poultry Research Complex",
@@ -12934,7 +12749,7 @@
    "is_government": false,
    "priority": 3,
    "id": "a876b4bd5ad2ad56",
-   "age_days": 20,
+   "age_days": 21,
    "carried_over": true,
    "is_new": false,
    "first_seen": "2026-12-05T18:52:45.782015+00:00",
@@ -12982,11 +12797,11 @@
    "is_government": false,
    "priority": 3,
    "id": "d7d027934718ef9d",
-   "age_days": 31,
+   "age_days": 32,
    "also_on": [],
    "first_seen": "2026-11-24T20:46:14.490643+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "UC Cooperative Extension Subtropical Crops Area Advisor, San Diego & Riverside Counties (AP# 24-17)",
@@ -13029,11 +12844,11 @@
    "is_government": false,
    "priority": 3,
    "id": "085155342d175a60",
-   "age_days": 35,
+   "age_days": 36,
    "also_on": [],
    "first_seen": "2026-11-19T19:06:04.535664+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "FSE PhD President's Doctoral Scholarship - Sensing Soil Health: Linking Biological Indicators and Human Perceptions",
@@ -13076,7 +12891,7 @@
    "is_government": false,
    "priority": 3,
    "id": "2607fb62bf67ddd5",
-   "age_days": 45,
+   "age_days": 46,
    "carried_over": true,
    "is_new": false,
    "first_seen": "2026-11-10T18:03:41.423350+00:00",
@@ -13124,7 +12939,7 @@
    "is_government": false,
    "priority": 3,
    "id": "12bdece4f215a3d4",
-   "age_days": 56,
+   "age_days": 57,
    "carried_over": true,
    "is_new": false,
    "first_seen": "2026-11-02T20:28:04.467956+00:00",
@@ -13172,11 +12987,11 @@
    "is_government": false,
    "priority": 3,
    "id": "006835d42dc464cb",
-   "age_days": 58,
+   "age_days": 59,
    "also_on": [],
    "first_seen": "2026-12-10T01:01:57.426514+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Extension Agent, Ag-Livestock & Forages (Assistant, Associate, or Full)",
@@ -13219,11 +13034,11 @@
    "is_government": false,
    "priority": 3,
    "id": "f32c7e12e49d029f",
-   "age_days": 63,
+   "age_days": 64,
    "also_on": [],
    "first_seen": "2026-10-24T14:05:42.099629+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Field Specialist in Agronomy and Assistant Director of the Wurdack Extension and Education Center",
@@ -13266,11 +13081,11 @@
    "is_government": false,
    "priority": 3,
    "id": "dcf27e4a0369be25",
-   "age_days": 80,
+   "age_days": 81,
    "also_on": [],
    "first_seen": "2026-10-07T17:30:58.328236+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Livestock Operations Specialist",
@@ -13313,11 +13128,11 @@
    "is_government": false,
    "priority": 3,
    "id": "7e847337e28ab39d",
-   "age_days": 98,
+   "age_days": 99,
    "also_on": [],
    "first_seen": "2026-09-18T14:36:17.287733+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "[Learn/Earn] Farm Assistant",
@@ -13360,11 +13175,11 @@
    "is_government": false,
    "priority": 3,
    "id": "b36c92da3cafb5a3",
-   "age_days": 102,
+   "age_days": 103,
    "also_on": [],
    "first_seen": "2026-09-16T15:07:35.918780+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "[POOL] Farm Aide 1",
@@ -13407,11 +13222,11 @@
    "is_government": false,
    "priority": 3,
    "id": "f38bd81cbecf1b68",
-   "age_days": 114,
+   "age_days": 115,
    "also_on": [],
    "first_seen": "2026-09-03T14:41:30.381269+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Soil Sampling Field Technician, Environmental Science, Policy and Management (9603C) #90406",
@@ -13452,11 +13267,11 @@
    "is_government": false,
    "priority": 3,
    "id": "4edf1247fe1edb2d",
-   "age_days": 1,
+   "age_days": 2,
    "also_on": [],
    "first_seen": "2026-12-23T17:30:28.373331+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Instructional Lab Technician / Agriculture",
@@ -13497,11 +13312,11 @@
    "is_government": false,
    "priority": 3,
    "id": "3503fa608c363b6b",
-   "age_days": 2,
+   "age_days": 3,
    "also_on": [],
    "first_seen": "2026-12-23T17:30:28.373331+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Dean, College of Agriculture (Administrator IV)",
@@ -13542,11 +13357,11 @@
    "is_government": false,
    "priority": 3,
    "id": "b90f21d4a2713278",
-   "age_days": 6,
+   "age_days": 7,
    "also_on": [],
    "first_seen": "2026-12-19T15:33:15.252036+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Horticulturist–Garden Curator",
@@ -13587,11 +13402,11 @@
    "is_government": false,
    "priority": 3,
    "id": "2238a7bb15667274",
-   "age_days": 6,
+   "age_days": 7,
    "also_on": [],
    "first_seen": "2026-12-20T15:46:17.662398+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Agricultural Assistant III",
@@ -13632,11 +13447,11 @@
    "is_government": false,
    "priority": 3,
    "id": "430c8ec7aa99d5e5",
-   "age_days": 7,
+   "age_days": 8,
    "also_on": [],
    "first_seen": "2026-12-17T16:54:30.453145+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Extension Agent, Ag-Field Crops (Assistant, Associate, or Full Agent)",
@@ -13677,11 +13492,11 @@
    "is_government": false,
    "priority": 3,
    "id": "dc3432d63920064b",
-   "age_days": 8,
+   "age_days": 9,
    "also_on": [],
    "first_seen": "2026-12-18T16:26:30.386469+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Extension Agent, Ag (Consumer Horticulture) - Assistant, Associate or Full Agent",
@@ -13722,11 +13537,11 @@
    "is_government": false,
    "priority": 3,
    "id": "49e82a17afd5e7e9",
-   "age_days": 8,
+   "age_days": 9,
    "also_on": [],
    "first_seen": "2026-12-18T16:26:30.386469+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Director of Development, College of Food, Agricultural, and Environmental Sciences",
@@ -13767,11 +13582,11 @@
    "is_government": false,
    "priority": 3,
    "id": "11cccf5b02fe7cee",
-   "age_days": 8,
+   "age_days": 9,
    "also_on": [],
    "first_seen": "2026-12-18T16:26:30.386469+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Director of Development - College of Agriculture",
@@ -13812,11 +13627,11 @@
    "is_government": false,
    "priority": 3,
    "id": "f7b23a38f6c6e7dd",
-   "age_days": 10,
+   "age_days": 11,
    "also_on": [],
    "first_seen": "2026-12-16T20:01:19.007911+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Agricultural Assistant II",
@@ -13857,7 +13672,7 @@
    "is_government": false,
    "priority": 3,
    "id": "5d9a25c6a4ee2dd4",
-   "age_days": 14,
+   "age_days": 15,
    "carried_over": true,
    "is_new": false,
    "first_seen": "2026-12-13T02:09:04.933982+00:00",
@@ -13903,11 +13718,11 @@
    "is_government": false,
    "priority": 3,
    "id": "3f4cb967a7f98baa",
-   "age_days": 16,
+   "age_days": 17,
    "also_on": [],
    "first_seen": "2026-12-10T01:01:57.426514+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Extension Agent, Ag-Horticulture (Assistant, Associate or Full)",
@@ -13948,11 +13763,11 @@
    "is_government": false,
    "priority": 3,
    "id": "e757c594bc0018d0",
-   "age_days": 16,
+   "age_days": 17,
    "also_on": [],
    "first_seen": "2026-12-10T01:01:57.426514+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Grand Farm Support Technician",
@@ -13993,11 +13808,11 @@
    "is_government": false,
    "priority": 3,
    "id": "3a6fe9d0243189a7",
-   "age_days": 20,
+   "age_days": 21,
    "also_on": [],
    "first_seen": "2026-12-05T18:52:45.782015+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Manager I - Assistant Agricultural Resources Manager",
@@ -14038,11 +13853,11 @@
    "is_government": false,
    "priority": 3,
    "id": "7ccbff12199a075a",
-   "age_days": 20,
+   "age_days": 21,
    "also_on": [],
    "first_seen": "2026-12-06T18:49:52.381597+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Agricultural Specialist - Griffin Campus",
@@ -14083,11 +13898,11 @@
    "is_government": false,
    "priority": 3,
    "id": "9b40b0fcccd4c7fe",
-   "age_days": 20,
+   "age_days": 21,
    "also_on": [],
    "first_seen": "2026-12-05T18:52:45.782015+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Plant Pathology Research Technician (Chowdhury)",
@@ -14128,11 +13943,11 @@
    "is_government": false,
    "priority": 3,
    "id": "eff9ad4a26877789",
-   "age_days": 20,
+   "age_days": 21,
    "also_on": [],
    "first_seen": "2026-12-05T18:52:45.782015+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Undergraduate Researcher in Soil Science",
@@ -14173,11 +13988,11 @@
    "is_government": false,
    "priority": 3,
    "id": "a412238d6e13e35f",
-   "age_days": 20,
+   "age_days": 21,
    "also_on": [],
    "first_seen": "2026-12-05T18:52:45.782015+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Forest Soil Fieldwork Temporary Technician",
@@ -14218,11 +14033,11 @@
    "is_government": false,
    "priority": 3,
    "id": "30472b707212da20",
-   "age_days": 20,
+   "age_days": 21,
    "also_on": [],
    "first_seen": "2026-12-05T18:52:45.782015+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Soil Science Intern",
@@ -14263,11 +14078,11 @@
    "is_government": false,
    "priority": 3,
    "id": "c82c81411bf75ea7",
-   "age_days": 20,
+   "age_days": 21,
    "also_on": [],
    "first_seen": "2026-12-05T18:52:45.782015+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Agriculture Residential Faculty",
@@ -14308,57 +14123,11 @@
    "is_government": false,
    "priority": 3,
    "id": "e1bcb11b8c184161",
-   "age_days": 20,
+   "age_days": 21,
    "also_on": [],
    "first_seen": "2026-12-06T18:49:52.381597+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
-  },
-  {
-   "title": "Manager, Agriculture Building Plan & Systems",
-   "org": "Auburn University",
-   "location": "",
-   "url": "https://jobs.chronicle.com/job/38074217/manager-agriculture-building-plan-and-systems/",
-   "posted": "2026-12-04T10:00:00+00:00",
-   "summary": "Competitive Salary: Auburn University: Job Description Overview Manages the operation and maintenance of assigned buildings and facilities for the College of Agriculture and other Auburn, Alabama, United States",
-   "salary": "",
-   "source": "Chronicle of Higher Ed",
-   "score": 46.5,
-   "role": "Other Academic",
-   "synergy": false,
-   "is_agricultural": true,
-   "via_discipline": false,
-   "ag_strength": 0.727,
-   "tech_strength": 0.0,
-   "ag_areas": [
-    "Agriculture, Crop & Soil Science"
-   ],
-   "tech_areas": [],
-   "matched": {
-    "Agriculture, Crop & Soil Science": [
-     "Agriculture"
-    ]
-   },
-   "match_terms": [
-    "Agriculture"
-   ],
-   "areas": [
-    "Agriculture, Crop & Soil Science"
-   ],
-   "country": "United States",
-   "region": "North America",
-   "is_faculty": false,
-   "is_tenure_track": false,
-   "is_priority_country": false,
-   "is_government": false,
-   "priority": 3,
-   "id": "947fcdb65954157e",
-   "age_days": 21,
-   "carried_over": true,
-   "is_new": false,
-   "first_seen": "2026-12-07T23:56:58.796348+00:00",
-   "last_seen": "2026-12-15T07:51:39.266695+00:00",
-   "also_on": []
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Chairperson, Department of Animal Science",
@@ -14399,7 +14168,7 @@
    "is_government": false,
    "priority": 3,
    "id": "7df226aac32c3757",
-   "age_days": 23,
+   "age_days": 24,
    "carried_over": true,
    "is_new": false,
    "first_seen": "2026-12-06T18:49:52.381597+00:00",
@@ -14445,11 +14214,11 @@
    "is_government": false,
    "priority": 3,
    "id": "c86bb04149b86f71",
-   "age_days": 24,
+   "age_days": 25,
    "also_on": [],
    "first_seen": "2026-12-02T08:09:21.592315+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Extension Agent I/II, Agriculture",
@@ -14490,11 +14259,11 @@
    "is_government": false,
    "priority": 3,
    "id": "23ddfb00f90e118f",
-   "age_days": 30,
+   "age_days": 31,
    "also_on": [],
    "first_seen": "2026-11-25T20:04:15.453583+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Temporary Farm to School Graphic Design Intern",
@@ -14535,11 +14304,11 @@
    "is_government": false,
    "priority": 3,
    "id": "74c275f9489542a6",
-   "age_days": 31,
+   "age_days": 32,
    "also_on": [],
    "first_seen": "2026-11-24T20:46:14.490643+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Extension Agent, Ag-Local Foods/Farmers Market Commercial Kitchen Manager",
@@ -14580,11 +14349,11 @@
    "is_government": false,
    "priority": 3,
    "id": "f4d9601a13004ad7",
-   "age_days": 34,
+   "age_days": 35,
    "also_on": [],
    "first_seen": "2026-11-21T17:43:07.711014+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Associate Dean, Research and Director Nevada Agricultural Experiment Station",
@@ -14625,7 +14394,7 @@
    "is_government": false,
    "priority": 3,
    "id": "e88b8056ba5021e1",
-   "age_days": 38,
+   "age_days": 39,
    "carried_over": true,
    "is_new": false,
    "first_seen": "2026-11-18T18:57:42.215038+00:00",
@@ -14671,11 +14440,11 @@
    "is_government": false,
    "priority": 3,
    "id": "512586a02dba9b29",
-   "age_days": 43,
+   "age_days": 44,
    "also_on": [],
    "first_seen": "2026-11-13T17:57:41.288057+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Research Technician (Soil and Water Conservation)",
@@ -14716,11 +14485,11 @@
    "is_government": false,
    "priority": 3,
    "id": "8b91196869636c94",
-   "age_days": 45,
+   "age_days": 46,
    "also_on": [],
    "first_seen": "2026-12-22T17:39:35.214208+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Business Administrator I - College of Agriculture and Natural Resources",
@@ -14761,11 +14530,11 @@
    "is_government": false,
    "priority": 3,
    "id": "297a22caac7b84d8",
-   "age_days": 46,
+   "age_days": 47,
    "also_on": [],
    "first_seen": "2026-11-10T18:03:41.423350+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Minnesota Agricultural Experiment Station (MAES) Finance Lead",
@@ -14806,11 +14575,11 @@
    "is_government": false,
    "priority": 3,
    "id": "95fcb9f983765918",
-   "age_days": 53,
+   "age_days": 54,
    "also_on": [],
    "first_seen": "2026-11-04T18:08:49.957399+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Student Employee-Agriculture Sciences-Agriculture Education Student Worker",
@@ -14851,7 +14620,7 @@
    "is_government": false,
    "priority": 3,
    "id": "50aca66602006ac3",
-   "age_days": 54,
+   "age_days": 55,
    "carried_over": true,
    "is_new": false,
    "first_seen": "2026-11-02T20:28:04.467956+00:00",
@@ -14897,11 +14666,11 @@
    "is_government": false,
    "priority": 3,
    "id": "5faee768e1e99d65",
-   "age_days": 56,
+   "age_days": 57,
    "also_on": [],
    "first_seen": "2026-12-12T03:33:18.531328+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Extension Faculty - Cassia County, Horticulture, Small Acreage,",
@@ -14942,11 +14711,11 @@
    "is_government": false,
    "priority": 3,
    "id": "dd08fccef56faf87",
-   "age_days": 56,
+   "age_days": 57,
    "also_on": [],
    "first_seen": "2026-10-31T15:50:31.974430+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Farm Operations Foreperson",
@@ -14987,11 +14756,11 @@
    "is_government": false,
    "priority": 3,
    "id": "1eddc6ddf49b7136",
-   "age_days": 56,
+   "age_days": 57,
    "also_on": [],
    "first_seen": "2026-12-12T03:33:18.531328+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Farm Operations Manager",
@@ -15032,11 +14801,11 @@
    "is_government": false,
    "priority": 3,
    "id": "50459f1a16c9c392",
-   "age_days": 56,
+   "age_days": 57,
    "also_on": [],
    "first_seen": "2026-10-30T16:47:06.145089+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Agricultural Mediation Director - #192864",
@@ -15077,11 +14846,12 @@
    "is_government": false,
    "priority": 3,
    "id": "6c9015dbaf7064c1",
-   "age_days": 59,
-   "also_on": [],
-   "first_seen": "2026-12-05T18:52:45.782015+00:00",
+   "age_days": 60,
+   "carried_over": true,
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "first_seen": "2026-12-05T18:52:45.782015+00:00",
+   "last_seen": "2026-12-25T17:19:05.475722+00:00",
+   "also_on": []
   },
   {
    "title": "Extension Educator, Agriculture Natural Resources - Shelby County",
@@ -15122,7 +14892,7 @@
    "is_government": false,
    "priority": 3,
    "id": "f0f95d7021067c55",
-   "age_days": 62,
+   "age_days": 63,
    "carried_over": true,
    "is_new": false,
    "first_seen": "2026-10-28T16:46:31.721258+00:00",
@@ -15168,7 +14938,7 @@
    "is_government": false,
    "priority": 3,
    "id": "8954d7495729f9a8",
-   "age_days": 62,
+   "age_days": 63,
    "carried_over": true,
    "is_new": false,
    "first_seen": "2026-10-25T14:30:13.421512+00:00",
@@ -15214,11 +14984,11 @@
    "is_government": false,
    "priority": 3,
    "id": "ee94a2777ebc1a3d",
-   "age_days": 66,
+   "age_days": 67,
    "also_on": [],
    "first_seen": "2026-12-02T08:09:21.592315+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Associate Director - Agricultural Research/Extension Center",
@@ -15259,7 +15029,7 @@
    "is_government": false,
    "priority": 3,
    "id": "9f1ed1c7d5345226",
-   "age_days": 71,
+   "age_days": 72,
    "carried_over": true,
    "is_new": false,
    "first_seen": "2026-10-17T13:51:06.625452+00:00",
@@ -15305,11 +15075,11 @@
    "is_government": false,
    "priority": 3,
    "id": "3fbef897e3ed5cd5",
-   "age_days": 72,
+   "age_days": 73,
    "also_on": [],
    "first_seen": "2026-10-15T15:11:46.129025+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Field Specialist in Agronomy – Franklin County, MO",
@@ -15350,11 +15120,11 @@
    "is_government": false,
    "priority": 3,
    "id": "e564d71caff7a119",
-   "age_days": 80,
+   "age_days": 81,
    "also_on": [],
    "first_seen": "2026-10-07T17:30:58.328236+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Field Specialist in Agricultural Business – Benton County, MO",
@@ -15395,11 +15165,11 @@
    "is_government": false,
    "priority": 3,
    "id": "a1a95c25596fb025",
-   "age_days": 80,
+   "age_days": 81,
    "also_on": [],
    "first_seen": "2026-10-07T17:30:58.328236+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Field Specialist in Horticulture – Daviess County, MO",
@@ -15440,11 +15210,11 @@
    "is_government": false,
    "priority": 3,
    "id": "890262f21892ba41",
-   "age_days": 80,
+   "age_days": 81,
    "also_on": [],
    "first_seen": "2026-10-07T17:30:58.328236+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Field Specialist in Horticulture – St. Clair County, MO",
@@ -15485,11 +15255,11 @@
    "is_government": false,
    "priority": 3,
    "id": "9bce5d51f2929907",
-   "age_days": 80,
+   "age_days": 81,
    "also_on": [],
    "first_seen": "2026-10-07T17:30:58.328236+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Manager Greenhouse and Gardens FS9912",
@@ -15530,11 +15300,11 @@
    "is_government": false,
    "priority": 3,
    "id": "8fb8f588bef56771",
-   "age_days": 83,
+   "age_days": 84,
    "also_on": [],
    "first_seen": "2026-10-03T14:48:30.352830+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Horticulture Supervisor",
@@ -15575,11 +15345,11 @@
    "is_government": false,
    "priority": 3,
    "id": "d8a79fedd34ca091",
-   "age_days": 85,
+   "age_days": 86,
    "also_on": [],
    "first_seen": "2026-10-02T16:21:19.729211+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Academic Retention Administrator - Agriculture and Industry",
@@ -15620,11 +15390,11 @@
    "is_government": false,
    "priority": 3,
    "id": "f89540c2dedd95ca",
-   "age_days": 91,
+   "age_days": 92,
    "also_on": [],
    "first_seen": "2026-09-26T14:38:26.851307+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Director of Fundraising for the Jordan College of Agricultural Sciences and Technology",
@@ -15665,11 +15435,11 @@
    "is_government": false,
    "priority": 3,
    "id": "561c09c7b635e350",
-   "age_days": 94,
+   "age_days": 95,
    "also_on": [],
    "first_seen": "2026-10-24T14:05:42.099629+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Dean, John W. Garland College of Engineering, Science, Technology, and Agriculture",
@@ -15710,11 +15480,11 @@
    "is_government": false,
    "priority": 3,
    "id": "7a423402ffb925ba",
-   "age_days": 95,
+   "age_days": 96,
    "also_on": [],
    "first_seen": "2026-11-10T18:03:41.423350+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Field Specialist in Agricultural Business and Urban Agriculture - Clay County",
@@ -15755,11 +15525,11 @@
    "is_government": false,
    "priority": 3,
    "id": "5951d55563a67844",
-   "age_days": 99,
+   "age_days": 100,
    "also_on": [],
    "first_seen": "2026-09-18T14:36:17.287733+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Associate Vice President, Philanthropy, College of Food, Agricultural and Natural Resource Sciences",
@@ -15800,7 +15570,7 @@
    "is_government": false,
    "priority": 3,
    "id": "f6d584b2d20ed135",
-   "age_days": 102,
+   "age_days": 103,
    "carried_over": true,
    "is_new": false,
    "first_seen": "2026-09-18T14:36:17.287733+00:00",
@@ -15846,11 +15616,11 @@
    "is_government": false,
    "priority": 3,
    "id": "bea47b89e1e7149a",
-   "age_days": 105,
+   "age_days": 106,
    "also_on": [],
    "first_seen": "2026-09-12T13:42:20.096673+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Student Employee, Agriculture Lab/Office Assistant",
@@ -15891,11 +15661,11 @@
    "is_government": false,
    "priority": 3,
    "id": "8f82b5adeff68bce",
-   "age_days": 106,
+   "age_days": 107,
    "also_on": [],
    "first_seen": "2026-09-13T14:32:17.853850+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Student Research Assistant / School of Agricultural Sciences",
@@ -15936,11 +15706,11 @@
    "is_government": false,
    "priority": 3,
    "id": "89edc3fa7e6a2cb3",
-   "age_days": 118,
+   "age_days": 119,
    "also_on": [],
    "first_seen": "2026-08-29T15:11:03.889732+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Animal Scientist",
@@ -15983,11 +15753,12 @@
    "is_government": false,
    "priority": 3,
    "id": "2d8d43bc5f6d0caa",
-   "age_days": 37,
-   "also_on": [],
-   "first_seen": "2026-11-19T19:06:04.535664+00:00",
+   "age_days": 38,
+   "carried_over": true,
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "first_seen": "2026-11-19T19:06:04.535664+00:00",
+   "last_seen": "2026-12-25T17:19:05.475722+00:00",
+   "also_on": []
   },
   {
    "title": "Adjunct Instructor – Agribusiness, Agronomy, Animal Science, and Farm Operations",
@@ -16032,11 +15803,11 @@
    "is_government": false,
    "priority": 3,
    "id": "12f672763dd1382d",
-   "age_days": 38,
+   "age_days": 39,
    "also_on": [],
    "first_seen": "2026-11-17T19:17:06.626658+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Part-time Faculty: Agriculture Horticulture Viticulture - 84164",
@@ -16081,13 +15852,13 @@
    "is_government": false,
    "priority": 3,
    "id": "ae3d52ad1f7d40d0",
-   "age_days": 49,
+   "age_days": 50,
    "also_on": [
     "Inside Higher Ed"
    ],
    "first_seen": "2026-11-10T18:03:41.423350+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Crop Science, Agriculture - Part-time Adjunct Pool",
@@ -16132,11 +15903,11 @@
    "is_government": false,
    "priority": 3,
    "id": "2e1021de8fadef31",
-   "age_days": 51,
+   "age_days": 52,
    "also_on": [],
    "first_seen": "2026-11-04T18:08:49.957399+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Director, Center of Excellence for Sustainability and Food Security",
@@ -16182,11 +15953,11 @@
    "is_government": false,
    "priority": 3,
    "id": "ad7a5fed6d3b3f5f",
-   "age_days": 32,
+   "age_days": 33,
    "also_on": [],
    "first_seen": "2026-12-16T20:01:19.007911+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Geospatial Data Coordinator",
@@ -16227,11 +15998,11 @@
    "is_government": false,
    "priority": 3,
    "id": "48c34c8625ec0d22",
-   "age_days": 11,
+   "age_days": 12,
    "also_on": [],
    "first_seen": "2026-12-15T07:51:39.266695+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Research Manager D, Rodent Metabolic Phenotyping Core",
@@ -16272,7 +16043,7 @@
    "is_government": false,
    "priority": 3,
    "id": "e80a8c2698629776",
-   "age_days": 30,
+   "age_days": 31,
    "carried_over": true,
    "is_new": false,
    "first_seen": "2026-11-26T19:45:25.183214+00:00",
@@ -16320,11 +16091,11 @@
    "is_government": false,
    "priority": 3,
    "id": "7c0857851f5cba7d",
-   "age_days": 9,
+   "age_days": 10,
    "also_on": [],
    "first_seen": "2026-12-16T04:50:10.209177+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Ornamental Horticulture Instructor (Agriculture) - Part-time Adjunct Pool",
@@ -16367,12 +16138,11 @@
    "is_government": false,
    "priority": 3,
    "id": "3a02d3d6ccc3f01d",
-   "age_days": 21,
-   "carried_over": true,
-   "is_new": false,
+   "age_days": 22,
+   "also_on": [],
    "first_seen": "2026-12-04T19:19:16.170338+00:00",
-   "last_seen": "2026-12-22T17:39:35.214208+00:00",
-   "also_on": []
+   "is_new": false,
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Horticulture/Cannabis Science- Adjunct Instructor",
@@ -16415,7 +16185,7 @@
    "is_government": false,
    "priority": 3,
    "id": "451d3fa67a56488c",
-   "age_days": 35,
+   "age_days": 36,
    "carried_over": true,
    "is_new": false,
    "first_seen": "2026-11-21T17:43:07.711014+00:00",
@@ -16463,11 +16233,12 @@
    "is_government": false,
    "priority": 3,
    "id": "31315e18a9501f51",
-   "age_days": 59,
-   "also_on": [],
-   "first_seen": "2026-10-28T16:46:31.721258+00:00",
+   "age_days": 60,
+   "carried_over": true,
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "first_seen": "2026-10-28T16:46:31.721258+00:00",
+   "last_seen": "2026-12-25T17:19:05.475722+00:00",
+   "also_on": []
   },
   {
    "title": "Irrigation Technician",
@@ -16508,11 +16279,11 @@
    "is_government": false,
    "priority": 3,
    "id": "32b64d50adf45d0f",
-   "age_days": 6,
+   "age_days": 7,
    "also_on": [],
    "first_seen": "2026-12-20T15:46:17.662398+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Irrigation Specialist",
@@ -16553,13 +16324,13 @@
    "is_government": false,
    "priority": 3,
    "id": "cd42726b2d1ebd9b",
-   "age_days": 7,
+   "age_days": 8,
    "also_on": [
     "Inside Higher Ed"
    ],
    "first_seen": "2026-12-19T15:33:15.252036+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "SENIOR IRRIGATION TECHNICIAN",
@@ -16600,11 +16371,11 @@
    "is_government": false,
    "priority": 3,
    "id": "d0dcc10ca0b7ffeb",
-   "age_days": 45,
+   "age_days": 46,
    "also_on": [],
    "first_seen": "2026-11-11T18:00:01.049227+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Irrigation Technician",
@@ -16645,11 +16416,11 @@
    "is_government": false,
    "priority": 3,
    "id": "261772d75001b6cf",
-   "age_days": 100,
+   "age_days": 101,
    "also_on": [],
    "first_seen": "2026-09-16T15:07:35.918780+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Part-Time Instructor of Culinary Arts - School of Agriculture, Industry and Trades - Modesto Ju...",
@@ -16690,11 +16461,11 @@
    "is_government": false,
    "priority": 3,
    "id": "61391559034e25fd",
-   "age_days": 2,
+   "age_days": 3,
    "also_on": [],
    "first_seen": "2026-12-24T17:24:41.776790+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Adjunct Faculty: Horticulture",
@@ -16735,11 +16506,11 @@
    "is_government": false,
    "priority": 3,
    "id": "031eea01df297258",
-   "age_days": 8,
+   "age_days": 9,
    "also_on": [],
    "first_seen": "2026-12-17T16:54:30.453145+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Mechanized Agriculture Instructor- Part-time Adjunct Pool",
@@ -16780,11 +16551,11 @@
    "is_government": false,
    "priority": 3,
    "id": "5b88971adcf8e867",
-   "age_days": 9,
+   "age_days": 10,
    "also_on": [],
    "first_seen": "2026-12-16T04:50:10.209177+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Agriculture Production Instructor, Part-time Adjunct Pool",
@@ -16825,13 +16596,13 @@
    "is_government": false,
    "priority": 3,
    "id": "299d8a660865faed",
-   "age_days": 10,
+   "age_days": 11,
    "also_on": [
     "Inside Higher Ed"
    ],
    "first_seen": "2026-12-16T20:01:19.007911+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Part-time Faculty, Dept. of Agriculture",
@@ -16872,11 +16643,12 @@
    "is_government": false,
    "priority": 3,
    "id": "a8c4e8aa3f68036e",
-   "age_days": 14,
-   "also_on": [],
-   "first_seen": "2026-12-12T03:33:18.531328+00:00",
+   "age_days": 15,
+   "carried_over": true,
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "first_seen": "2026-12-12T03:33:18.531328+00:00",
+   "last_seen": "2026-12-25T17:19:05.475722+00:00",
+   "also_on": []
   },
   {
    "title": "PhD Studentship in Artificial Intelligence – Small Models, Smart Satellites: Efficient Vision-Language AI for Earth Observation",
@@ -16925,11 +16697,11 @@
    "is_government": false,
    "priority": 3,
    "id": "d58b63a0a54c2e61",
-   "age_days": 17,
+   "age_days": 18,
    "also_on": [],
    "first_seen": "2026-12-08T22:01:17.350260+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Part-Time Instructor Pool - Environmental Horticulture",
@@ -16970,11 +16742,11 @@
    "is_government": false,
    "priority": 3,
    "id": "d1e62d21805e3237",
-   "age_days": 18,
+   "age_days": 19,
    "also_on": [],
    "first_seen": "2026-12-07T23:56:58.796348+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Part-Time Instructor Pool - Landscape Drafting, Environmental Horticulture",
@@ -17015,11 +16787,11 @@
    "is_government": false,
    "priority": 3,
    "id": "05f3eceada07d22c",
-   "age_days": 18,
+   "age_days": 19,
    "also_on": [],
    "first_seen": "2026-12-07T23:56:58.796348+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Agriculture Business Instructor, Early College - Part-time Adjunct Pool",
@@ -17060,7 +16832,7 @@
    "is_government": false,
    "priority": 3,
    "id": "5fb426625f8bd382",
-   "age_days": 21,
+   "age_days": 22,
    "carried_over": true,
    "is_new": false,
    "first_seen": "2026-12-04T19:19:16.170338+00:00",
@@ -17106,11 +16878,11 @@
    "is_government": false,
    "priority": 3,
    "id": "f0a2579f40338c96",
-   "age_days": 22,
+   "age_days": 23,
    "also_on": [],
    "first_seen": "2026-12-04T19:19:16.170338+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Adjunct Instructor, Agriculture",
@@ -17151,11 +16923,11 @@
    "is_government": false,
    "priority": 3,
    "id": "960cec939a11e9d6",
-   "age_days": 30,
+   "age_days": 31,
    "also_on": [],
    "first_seen": "2026-11-25T20:04:15.453583+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Adjunct Instructor - Agriculture Equipment Technology",
@@ -17196,11 +16968,11 @@
    "is_government": false,
    "priority": 3,
    "id": "2726277c21ce7707",
-   "age_days": 38,
+   "age_days": 39,
    "also_on": [],
    "first_seen": "2026-11-17T19:17:06.626658+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "z-Part-Time Adjunct Faculty Pool- Agricultural Management",
@@ -17241,11 +17013,11 @@
    "is_government": false,
    "priority": 3,
    "id": "4881b8f41926cb96",
-   "age_days": 39,
+   "age_days": 40,
    "also_on": [],
    "first_seen": "2026-11-17T19:17:06.626658+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "PhD Studentship: Soil Carbon and Soil Health Through Landscape Transition",
@@ -17293,7 +17065,7 @@
    "is_government": false,
    "priority": 3,
    "id": "ab34f7f6647c737a",
-   "age_days": 64,
+   "age_days": 65,
    "carried_over": true,
    "is_new": false,
    "first_seen": "2026-10-22T15:27:25.245160+00:00",
@@ -17339,7 +17111,7 @@
    "is_government": false,
    "priority": 3,
    "id": "36fec69159697311",
-   "age_days": 95,
+   "age_days": 96,
    "carried_over": true,
    "is_new": false,
    "first_seen": "2026-09-23T15:09:33.859615+00:00",
@@ -17385,13 +17157,13 @@
    "is_government": false,
    "priority": 3,
    "id": "7dbda02d5aad2fa3",
-   "age_days": 114,
+   "age_days": 115,
    "also_on": [
     "Inside Higher Ed"
    ],
    "first_seen": "2026-09-04T14:28:25.015830+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "PhD Studentship: Soil Carbon Dynamics Following Amazon Forest Wildfires",
@@ -17437,59 +17209,11 @@
    "is_government": false,
    "priority": 3,
    "id": "ec1c466fae1aa05d",
-   "age_days": 43,
+   "age_days": 44,
    "also_on": [],
    "first_seen": "2026-11-12T18:30:15.091134+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
-  },
-  {
-   "title": "Postdoctoral researcher: Restoration of arable plant communities for pollinators",
-   "org": "Talentech",
-   "location": "Sweden",
-   "url": "https://euraxess.ec.europa.eu/jobs/487418",
-   "posted": "2026-12-15T00:00:00+00:00",
-   "summary": "Department of Crop Production Ecology We seek a motivated postdoc interested in exploring alternative cropping practices to restore multifunctional weed communities and support pollinators. You will join a strong international and interdisciplinary research environment working with sustainable crop...",
-   "salary": "",
-   "source": "EURAXESS",
-   "score": 43.2,
-   "role": "Postdoctoral",
-   "synergy": false,
-   "is_agricultural": true,
-   "via_discipline": false,
-   "ag_strength": 0.437,
-   "tech_strength": 0.0,
-   "ag_areas": [
-    "Agriculture, Crop & Soil Science"
-   ],
-   "tech_areas": [],
-   "matched": {
-    "Agriculture, Crop & Soil Science": [
-     "Crop production",
-     "Crops"
-    ]
-   },
-   "match_terms": [
-    "Crop production",
-    "Crops"
-   ],
-   "areas": [
-    "Agriculture, Crop & Soil Science"
-   ],
-   "country": "Sweden",
-   "region": "Europe",
-   "is_faculty": false,
-   "is_tenure_track": false,
-   "is_priority_country": false,
-   "is_government": false,
-   "priority": 3,
-   "id": "c8c3ed2e3e5ac3bf",
-   "age_days": 10,
-   "carried_over": true,
-   "is_new": false,
-   "first_seen": "2026-12-15T07:51:39.266695+00:00",
-   "last_seen": "2026-12-15T07:51:39.266695+00:00",
-   "also_on": []
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Post Doctoral Associate",
@@ -17532,11 +17256,11 @@
    "is_government": false,
    "priority": 3,
    "id": "8e1fcfb6268246cb",
-   "age_days": 13,
+   "age_days": 14,
    "also_on": [],
    "first_seen": "2026-12-12T03:33:18.531328+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Post-Doctoral Associate - Pickering Lab",
@@ -17579,11 +17303,11 @@
    "is_government": false,
    "priority": 3,
    "id": "7ded0c32faf232d1",
-   "age_days": 20,
+   "age_days": 21,
    "also_on": [],
    "first_seen": "2026-12-05T18:52:45.782015+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Postdoctoral Fellow - Water Quality & Nutrient Management",
@@ -17626,11 +17350,11 @@
    "is_government": false,
    "priority": 3,
    "id": "492a29a25a9443c8",
-   "age_days": 74,
+   "age_days": 75,
    "also_on": [],
    "first_seen": "2026-10-13T17:43:19.494546+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Part-Time Faculty Geospatial and Environmental Science",
@@ -17671,11 +17395,11 @@
    "is_government": false,
    "priority": 3,
    "id": "f244ce3faeaf3c0f",
-   "age_days": 47,
+   "age_days": 48,
    "also_on": [],
    "first_seen": "2026-11-08T16:46:46.524597+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "PhD Studentship: CENTA 2027-B28 AI-Enhanced Global Hydrological Modelling for Assessing UK Water Security Threats",
@@ -17721,11 +17445,11 @@
    "is_government": false,
    "priority": 3,
    "id": "31b88d5d60514d2c",
-   "age_days": 39,
+   "age_days": 40,
    "also_on": [],
    "first_seen": "2026-11-16T20:37:36.967141+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Fully Funded PhD Studentship: Unlocking the Carbon Dioxide Removal Potential of Sustainable Drainage Systems",
@@ -17771,11 +17495,11 @@
    "is_government": false,
    "priority": 3,
    "id": "f335ea36548b05ac",
-   "age_days": 3,
+   "age_days": 4,
    "also_on": [],
    "first_seen": "2026-12-22T17:39:35.214208+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Instructor Pool - 2026/2027: Natural Resources, Environmental Science, Sustainability, Geology, Fish & Wildlife, Forestry",
@@ -17821,11 +17545,11 @@
    "is_government": false,
    "priority": 3,
    "id": "96ce89d1d8bcb242",
-   "age_days": 17,
+   "age_days": 18,
    "also_on": [],
    "first_seen": "2026-12-10T01:01:57.426514+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "PhD Studentship: Good Vibrations: Evidencing the Links Between Soil Acoustics and Soil Health",
@@ -17868,7 +17592,7 @@
    "is_government": false,
    "priority": 3,
    "id": "17a7f461cf4c7715",
-   "age_days": 63,
+   "age_days": 64,
    "carried_over": true,
    "is_new": false,
    "first_seen": "2026-10-23T15:17:26.976614+00:00",
@@ -17914,11 +17638,11 @@
    "is_government": false,
    "priority": 3,
    "id": "996d5f2023d3a68e",
-   "age_days": 4,
+   "age_days": 5,
    "also_on": [],
    "first_seen": "2026-12-21T19:54:42.463805+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "PhD Researcher (f/m/x) From flowering trees to soil: Quantification of pollen fluxes and their ef...",
@@ -17959,11 +17683,11 @@
    "is_government": false,
    "priority": 3,
    "id": "4952e40cd3fbafce",
-   "age_days": 39,
+   "age_days": 40,
    "also_on": [],
    "first_seen": "2026-12-23T17:30:28.373331+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "PhD Position (f/m/x) From flowering trees to soil: Quantification of pollen fluxes and their effe...",
@@ -18004,7 +17728,7 @@
    "is_government": false,
    "priority": 3,
    "id": "38502fac048d070c",
-   "age_days": 39,
+   "age_days": 40,
    "carried_over": true,
    "is_new": false,
    "first_seen": "2026-12-02T08:09:21.592315+00:00",
@@ -18050,7 +17774,7 @@
    "is_government": false,
    "priority": 3,
    "id": "b890407f6bbbb860",
-   "age_days": 64,
+   "age_days": 65,
    "carried_over": true,
    "is_new": false,
    "first_seen": "2026-10-22T15:27:25.245160+00:00",
@@ -18096,7 +17820,7 @@
    "is_government": false,
    "priority": 3,
    "id": "e585754123896753",
-   "age_days": 64,
+   "age_days": 65,
    "carried_over": true,
    "is_new": false,
    "first_seen": "2026-10-22T15:27:25.245160+00:00",
@@ -18142,7 +17866,7 @@
    "is_government": false,
    "priority": 3,
    "id": "094005e36816efa5",
-   "age_days": 74,
+   "age_days": 75,
    "carried_over": true,
    "is_new": false,
    "first_seen": "2026-10-12T19:56:13.334815+00:00",
@@ -18188,11 +17912,11 @@
    "is_government": false,
    "priority": 3,
    "id": "403bdafd844ffa38",
-   "age_days": 14,
+   "age_days": 15,
    "also_on": [],
    "first_seen": "2026-12-15T07:51:39.266695+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "PhD Studentship: Functional interpretation of human NF1 genetic variation using precision genome editing and in vivo phenotyping",
@@ -18233,11 +17957,11 @@
    "is_government": false,
    "priority": 3,
    "id": "683b54b5146c3e2a",
-   "age_days": 58,
+   "age_days": 59,
    "also_on": [],
    "first_seen": "2026-10-28T16:46:31.721258+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Chellaram PhD Studentship: Urbanisation, food systems and nutrition – the impact, mechanisms and economics of community-led urban food production",
@@ -18280,11 +18004,11 @@
    "is_government": false,
    "priority": 3,
    "id": "1b3873b91309c15d",
-   "age_days": 2,
+   "age_days": 3,
    "also_on": [],
    "first_seen": "2026-12-23T17:30:28.373331+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Applied Research Hydrologist",
@@ -18323,7 +18047,7 @@
    "is_government": false,
    "priority": 3,
    "id": "1bfe88522f65efdb",
-   "age_days": 23,
+   "age_days": 24,
    "carried_over": true,
    "is_new": false,
    "first_seen": "2026-12-04T19:19:16.170338+00:00",
@@ -18369,11 +18093,11 @@
    "is_government": false,
    "priority": 3,
    "id": "8e7f395737563a5c",
-   "age_days": 42,
+   "age_days": 43,
    "also_on": [],
    "first_seen": "2026-11-13T17:57:41.288057+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "*Director, Ag Innovation",
@@ -18416,11 +18140,11 @@
    "is_government": false,
    "priority": 3,
    "id": "49b627de081eacbe",
-   "age_days": 7,
+   "age_days": 8,
    "also_on": [],
    "first_seen": "2026-12-19T15:33:15.252036+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Research Assoc Sr",
@@ -18463,11 +18187,11 @@
    "is_government": false,
    "priority": 3,
    "id": "f5f65d777904d582",
-   "age_days": 7,
+   "age_days": 8,
    "also_on": [],
    "first_seen": "2026-12-19T15:33:15.252036+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Field Assistant",
@@ -18510,11 +18234,11 @@
    "is_government": false,
    "priority": 3,
    "id": "d060dfca9ccc217b",
-   "age_days": 8,
+   "age_days": 9,
    "also_on": [],
    "first_seen": "2026-12-18T16:26:30.386469+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Barn Assistant",
@@ -18557,11 +18281,11 @@
    "is_government": false,
    "priority": 3,
    "id": "f0a0d56a73361190",
-   "age_days": 9,
+   "age_days": 10,
    "also_on": [],
    "first_seen": "2026-12-17T16:54:30.453145+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Grounds Equipment Mechanic",
@@ -18604,11 +18328,11 @@
    "is_government": false,
    "priority": 3,
    "id": "fa45493f9cb51da5",
-   "age_days": 10,
+   "age_days": 11,
    "also_on": [],
    "first_seen": "2026-12-16T20:01:19.007911+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Assistant Director, Texas Native Seeds - Alpine, Tx",
@@ -18651,11 +18375,11 @@
    "is_government": false,
    "priority": 3,
    "id": "679de058a61be253",
-   "age_days": 11,
+   "age_days": 12,
    "also_on": [],
    "first_seen": "2026-12-16T04:50:10.209177+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Animal Care Technician I- III 630079",
@@ -18698,11 +18422,11 @@
    "is_government": false,
    "priority": 3,
    "id": "da9c1e71f7352024",
-   "age_days": 14,
+   "age_days": 15,
    "also_on": [],
    "first_seen": "2026-12-13T02:09:04.933982+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Animal Care Technician - Milker",
@@ -18745,11 +18469,11 @@
    "is_government": false,
    "priority": 3,
    "id": "cc8dca6ed01218a3",
-   "age_days": 14,
+   "age_days": 15,
    "also_on": [],
    "first_seen": "2026-12-13T02:09:04.933982+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Research and Development Engineer I - Digital Ag",
@@ -18792,7 +18516,7 @@
    "is_government": false,
    "priority": 3,
    "id": "c8e45dd116790c24",
-   "age_days": 15,
+   "age_days": 16,
    "carried_over": true,
    "is_new": false,
    "first_seen": "2026-12-12T03:33:18.531328+00:00",
@@ -18840,11 +18564,11 @@
    "is_government": false,
    "priority": 3,
    "id": "982bd5cd5bcec297",
-   "age_days": 16,
+   "age_days": 17,
    "also_on": [],
    "first_seen": "2026-12-16T04:50:10.209177+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Extension Educator Family and Consumer Sciences, 4-H Youth Dev - Adair CS9648",
@@ -18887,11 +18611,11 @@
    "is_government": false,
    "priority": 3,
    "id": "9ced7d5b09b029dc",
-   "age_days": 17,
+   "age_days": 18,
    "also_on": [],
    "first_seen": "2026-12-08T22:01:17.350260+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Seed Equipment Technician",
@@ -18934,11 +18658,11 @@
    "is_government": false,
    "priority": 3,
    "id": "57e816fd0f9bf356",
-   "age_days": 17,
+   "age_days": 18,
    "also_on": [],
    "first_seen": "2026-12-08T22:01:17.350260+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Animal Technician II",
@@ -18981,11 +18705,11 @@
    "is_government": false,
    "priority": 3,
    "id": "ee5fcd073b492f21",
-   "age_days": 21,
+   "age_days": 22,
    "also_on": [],
    "first_seen": "2026-12-04T19:19:16.170338+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Stable Assistant",
@@ -19028,11 +18752,11 @@
    "is_government": false,
    "priority": 3,
    "id": "1f6019230b119f56",
-   "age_days": 22,
+   "age_days": 23,
    "also_on": [],
    "first_seen": "2026-12-04T19:19:16.170338+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Laboratory Technician 2: Product and Process Development, Food Innovation Center",
@@ -19075,7 +18799,7 @@
    "is_government": false,
    "priority": 3,
    "id": "2b92c7d9821c3c0a",
-   "age_days": 24,
+   "age_days": 25,
    "carried_over": true,
    "is_new": false,
    "first_seen": "2026-12-03T12:46:41.562692+00:00",
@@ -19123,11 +18847,11 @@
    "is_government": false,
    "priority": 3,
    "id": "7a667f38092674f6",
-   "age_days": 28,
+   "age_days": 29,
    "also_on": [],
    "first_seen": "2026-11-27T19:35:08.399796+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Barn Assistant",
@@ -19170,7 +18894,7 @@
    "is_government": false,
    "priority": 3,
    "id": "289540652eda4a94",
-   "age_days": 30,
+   "age_days": 31,
    "carried_over": true,
    "is_new": false,
    "first_seen": "2026-11-26T19:45:25.183214+00:00",
@@ -19218,7 +18942,7 @@
    "is_government": false,
    "priority": 3,
    "id": "44da2a88cc610c14",
-   "age_days": 30,
+   "age_days": 31,
    "carried_over": true,
    "is_new": false,
    "first_seen": "2026-11-26T19:45:25.183214+00:00",
@@ -19266,7 +18990,7 @@
    "is_government": false,
    "priority": 3,
    "id": "bbe62b88f977b6e9",
-   "age_days": 30,
+   "age_days": 31,
    "carried_over": true,
    "is_new": false,
    "first_seen": "2026-11-26T19:45:25.183214+00:00",
@@ -19314,7 +19038,7 @@
    "is_government": false,
    "priority": 3,
    "id": "a9821f6f59f36645",
-   "age_days": 30,
+   "age_days": 31,
    "carried_over": true,
    "is_new": false,
    "first_seen": "2026-11-26T19:45:25.183214+00:00",
@@ -19362,7 +19086,7 @@
    "is_government": false,
    "priority": 3,
    "id": "48ce42e74c619a04",
-   "age_days": 31,
+   "age_days": 32,
    "carried_over": true,
    "is_new": false,
    "first_seen": "2026-11-24T20:46:14.490643+00:00",
@@ -19410,7 +19134,7 @@
    "is_government": false,
    "priority": 3,
    "id": "6451044a79c4de49",
-   "age_days": 31,
+   "age_days": 32,
    "carried_over": true,
    "is_new": false,
    "first_seen": "2026-11-25T20:04:15.453583+00:00",
@@ -19458,7 +19182,7 @@
    "is_government": false,
    "priority": 3,
    "id": "5c7cb9b8db92a8f9",
-   "age_days": 33,
+   "age_days": 34,
    "carried_over": true,
    "is_new": false,
    "first_seen": "2026-11-22T17:58:28.824829+00:00",
@@ -19506,7 +19230,7 @@
    "is_government": false,
    "priority": 3,
    "id": "b0730fe2aa4dc6c0",
-   "age_days": 34,
+   "age_days": 35,
    "carried_over": true,
    "is_new": false,
    "first_seen": "2026-12-02T08:09:21.592315+00:00",
@@ -19554,7 +19278,7 @@
    "is_government": false,
    "priority": 3,
    "id": "b9c0e071c207dc1d",
-   "age_days": 35,
+   "age_days": 36,
    "carried_over": true,
    "is_new": false,
    "first_seen": "2026-11-21T17:43:07.711014+00:00",
@@ -19602,7 +19326,7 @@
    "is_government": false,
    "priority": 3,
    "id": "6af66fb8ec82cf1b",
-   "age_days": 37,
+   "age_days": 38,
    "carried_over": true,
    "is_new": false,
    "first_seen": "2026-11-19T19:06:04.535664+00:00",
@@ -19650,7 +19374,7 @@
    "is_government": false,
    "priority": 3,
    "id": "bdfc13f4a9dd625e",
-   "age_days": 8,
+   "age_days": 9,
    "carried_over": true,
    "is_new": false,
    "first_seen": "2026-12-18T16:26:30.386469+00:00",
@@ -19698,11 +19422,11 @@
    "is_government": false,
    "priority": 3,
    "id": "7a067ad28cb05b05",
-   "age_days": 14,
+   "age_days": 15,
    "also_on": [],
    "first_seen": "2026-12-12T03:33:18.531328+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Temporary Field/Summer Assistant - Henry 7",
@@ -19745,7 +19469,7 @@
    "is_government": false,
    "priority": 3,
    "id": "23d9a1383795371f",
-   "age_days": 17,
+   "age_days": 18,
    "carried_over": true,
    "is_new": false,
    "first_seen": "2026-12-08T22:01:17.350260+00:00",
@@ -19793,11 +19517,11 @@
    "is_government": false,
    "priority": 3,
    "id": "5af423ec8bc316e0",
-   "age_days": 20,
+   "age_days": 21,
    "also_on": [],
    "first_seen": "2026-12-05T18:52:45.782015+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Student Assistant- Monfort",
@@ -19840,11 +19564,11 @@
    "is_government": false,
    "priority": 3,
    "id": "0a5cfe80b5ef8726",
-   "age_days": 20,
+   "age_days": 21,
    "also_on": [],
    "first_seen": "2026-12-05T18:52:45.782015+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Laboratory Assistant - Habteselassie",
@@ -19887,11 +19611,11 @@
    "is_government": false,
    "priority": 3,
    "id": "4612039a68848a6d",
-   "age_days": 20,
+   "age_days": 21,
    "also_on": [],
    "first_seen": "2026-12-05T18:52:45.782015+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Temporary Lab/Field Assistant",
@@ -19934,11 +19658,11 @@
    "is_government": false,
    "priority": 3,
    "id": "5ad90da313c9c72d",
-   "age_days": 20,
+   "age_days": 21,
    "also_on": [],
    "first_seen": "2026-12-05T18:52:45.782015+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Research Technician - Grass Genomes (Devos Lab)",
@@ -19981,11 +19705,11 @@
    "is_government": false,
    "priority": 3,
    "id": "507578347ba6b2c2",
-   "age_days": 20,
+   "age_days": 21,
    "also_on": [],
    "first_seen": "2026-12-05T18:52:45.782015+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Temporary Laboratory Assistant - Huang",
@@ -20028,11 +19752,11 @@
    "is_government": false,
    "priority": 3,
    "id": "76d5ded0afe3a622",
-   "age_days": 20,
+   "age_days": 21,
    "also_on": [],
    "first_seen": "2026-12-05T18:52:45.782015+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "CSS- Student Associate- Shay 4",
@@ -20075,11 +19799,11 @@
    "is_government": false,
    "priority": 3,
    "id": "857e206e914f879e",
-   "age_days": 20,
+   "age_days": 21,
    "also_on": [],
    "first_seen": "2026-12-05T18:52:45.782015+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Temporary Field/Summer Assistant 7 - Basinger",
@@ -20122,11 +19846,11 @@
    "is_government": false,
    "priority": 3,
    "id": "f6fca0fc27c1cacb",
-   "age_days": 20,
+   "age_days": 21,
    "also_on": [],
    "first_seen": "2026-12-05T18:52:45.782015+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Temporary Lab/Research Assistant (5) - Devos Lab",
@@ -20169,11 +19893,11 @@
    "is_government": false,
    "priority": 3,
    "id": "57d4e822ae1eaa43",
-   "age_days": 20,
+   "age_days": 21,
    "also_on": [],
    "first_seen": "2026-12-05T18:52:45.782015+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Graduate Assistant - Jespersen",
@@ -20216,11 +19940,11 @@
    "is_government": false,
    "priority": 3,
    "id": "deeb02977c73e9c5",
-   "age_days": 20,
+   "age_days": 21,
    "also_on": [],
    "first_seen": "2026-12-05T18:52:45.782015+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Temporary Lab/Summer Field Assistant",
@@ -20263,11 +19987,11 @@
    "is_government": false,
    "priority": 3,
    "id": "43aa264878d392f8",
-   "age_days": 20,
+   "age_days": 21,
    "also_on": [],
    "first_seen": "2026-12-05T18:52:45.782015+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Student Assistant (1) - J. Thompson",
@@ -20310,11 +20034,11 @@
    "is_government": false,
    "priority": 3,
    "id": "2f9da2885b8c7490",
-   "age_days": 20,
+   "age_days": 21,
    "also_on": [],
    "first_seen": "2026-12-05T18:52:45.782015+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Student Laboratory Assistant - Zock 2",
@@ -20357,11 +20081,11 @@
    "is_government": false,
    "priority": 3,
    "id": "60fe8cb9df7bc492",
-   "age_days": 20,
+   "age_days": 21,
    "also_on": [],
    "first_seen": "2026-12-05T18:52:45.782015+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Temporary Research Assistant - Vines",
@@ -20404,11 +20128,11 @@
    "is_government": false,
    "priority": 3,
    "id": "44fc2db23fffaae1",
-   "age_days": 20,
+   "age_days": 21,
    "also_on": [],
    "first_seen": "2026-12-05T18:52:45.782015+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Temporary Field/Summer Assistant - Raymer",
@@ -20451,11 +20175,11 @@
    "is_government": false,
    "priority": 3,
    "id": "ab57183a86f8d463",
-   "age_days": 20,
+   "age_days": 21,
    "also_on": [],
    "first_seen": "2026-12-05T18:52:45.782015+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Temporary Field Assistant - Pritchard",
@@ -20498,11 +20222,11 @@
    "is_government": false,
    "priority": 3,
    "id": "acf3a23561475078",
-   "age_days": 20,
+   "age_days": 21,
    "also_on": [],
    "first_seen": "2026-12-05T18:52:45.782015+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Graduate Research Assistant - Huang",
@@ -20545,11 +20269,11 @@
    "is_government": false,
    "priority": 3,
    "id": "a1e5f2b202218d59",
-   "age_days": 20,
+   "age_days": 21,
    "also_on": [],
    "first_seen": "2026-12-05T18:52:45.782015+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Temporary Lab/Field Assistant (EARTH)",
@@ -20592,11 +20316,11 @@
    "is_government": false,
    "priority": 3,
    "id": "0a127db50277622b",
-   "age_days": 20,
+   "age_days": 21,
    "also_on": [],
    "first_seen": "2026-12-05T18:52:45.782015+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Temporary Field/Summer Assistant - Vines",
@@ -20639,11 +20363,11 @@
    "is_government": false,
    "priority": 3,
    "id": "ffc5dd7089b544e8",
-   "age_days": 20,
+   "age_days": 21,
    "also_on": [],
    "first_seen": "2026-12-05T18:52:45.782015+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Temporary Field/Lab Assistant - Mergoum",
@@ -20686,11 +20410,11 @@
    "is_government": false,
    "priority": 3,
    "id": "a58e09d5649b904c",
-   "age_days": 20,
+   "age_days": 21,
    "also_on": [],
    "first_seen": "2026-12-05T18:52:45.782015+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Temporary Lab/Research - Leclerc",
@@ -20733,11 +20457,11 @@
    "is_government": false,
    "priority": 3,
    "id": "176372cca1962947",
-   "age_days": 20,
+   "age_days": 21,
    "also_on": [],
    "first_seen": "2026-12-05T18:52:45.782015+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Field Research Assistant",
@@ -20780,11 +20504,11 @@
    "is_government": false,
    "priority": 3,
    "id": "e9723a8bb97f4ec2",
-   "age_days": 20,
+   "age_days": 21,
    "also_on": [],
    "first_seen": "2026-12-05T18:52:45.782015+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Student Assistant - Mailhot",
@@ -20827,11 +20551,11 @@
    "is_government": false,
    "priority": 3,
    "id": "9c49853c9f4c676d",
-   "age_days": 20,
+   "age_days": 21,
    "also_on": [],
    "first_seen": "2026-12-05T18:52:45.782015+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Temporary Variety Testing Assistant - Mailhot",
@@ -20874,11 +20598,11 @@
    "is_government": false,
    "priority": 3,
    "id": "17df81a89e136dcc",
-   "age_days": 20,
+   "age_days": 21,
    "also_on": [],
    "first_seen": "2026-12-05T18:52:45.782015+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Temporary Research Technician",
@@ -20921,11 +20645,11 @@
    "is_government": false,
    "priority": 3,
    "id": "ceff0a021ac13157",
-   "age_days": 20,
+   "age_days": 21,
    "also_on": [],
    "first_seen": "2026-12-05T18:52:45.782015+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "CAGT & ICD Business Manager",
@@ -20968,11 +20692,11 @@
    "is_government": false,
    "priority": 3,
    "id": "b8c932c965139b41",
-   "age_days": 20,
+   "age_days": 21,
    "also_on": [],
    "first_seen": "2026-12-05T18:52:45.782015+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "Research Assistant/Associate",
@@ -21015,11 +20739,11 @@
    "is_government": false,
    "priority": 3,
    "id": "7cfcf2713b0f2c40",
-   "age_days": 56,
+   "age_days": 57,
    "also_on": [],
    "first_seen": "2026-11-02T20:28:04.467956+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   },
   {
    "title": "PhD position in Multiphysics firn hydrology modelling in the ERC Synergy project FirnMelt (d/m/x/f)",
@@ -21058,7 +20782,7 @@
    "is_government": false,
    "priority": 3,
    "id": "bc9d05932172cbd2",
-   "age_days": 35,
+   "age_days": 36,
    "carried_over": true,
    "is_new": false,
    "first_seen": "2026-11-21T17:43:07.711014+00:00",
@@ -21102,7 +20826,7 @@
    "is_government": false,
    "priority": 3,
    "id": "d1c0cbb6a60bb8d3",
-   "age_days": 37,
+   "age_days": 38,
    "carried_over": true,
    "is_new": false,
    "first_seen": "2026-12-18T16:26:30.386469+00:00",
@@ -21146,11 +20870,11 @@
    "is_government": false,
    "priority": 3,
    "id": "aac1d77f871de529",
-   "age_days": 42,
+   "age_days": 43,
    "also_on": [],
    "first_seen": "2026-11-13T17:57:41.288057+00:00",
    "is_new": false,
-   "last_seen": "2026-12-25T17:19:05.475722+00:00"
+   "last_seen": "2026-12-26T16:33:55.662468+00:00"
   }
  ]
 }
